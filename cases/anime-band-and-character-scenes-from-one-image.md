@@ -9,7 +9,7 @@ Anime scenes: a band of girls playing guitar and drums outdoors, a door covered 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@seiiiiiiiiiiru](https://x.com/seiiiiiiiiiiru) |
-| Original post | 6.3k views · 84 likes · 16 reposts · 30 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 10k views · 119 likes · 21 reposts · 40 bookmarks · 6 replies (as of 2026-12-16) |
 
 ## Output
 
