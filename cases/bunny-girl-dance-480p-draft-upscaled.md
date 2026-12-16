@@ -9,7 +9,7 @@ A monochrome anime bunny-girl character dancing on a black background, made with
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 19k views · 88 likes · 5 reposts · 34 bookmarks · 0 replies (as of 2026-12-15) |
+| Original post | 21k views · 96 likes · 7 reposts · 37 bookmarks · 0 replies (as of 2026-12-16) |
 
 ## Output
 
