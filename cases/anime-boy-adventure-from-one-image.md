@@ -9,7 +9,7 @@ An anime sequence: a boy in a sailor-style school uniform reaches out a hand, wa
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@hiromi_sound](https://x.com/hiromi_sound) |
-| Original post | 9.8k views · 194 likes · 31 reposts · 71 bookmarks · 11 replies (as of 2026-12-15) |
+| Original post | 12k views · 225 likes · 38 reposts · 86 bookmarks · 11 replies (as of 2026-12-16) |
 
 ## Output
 
