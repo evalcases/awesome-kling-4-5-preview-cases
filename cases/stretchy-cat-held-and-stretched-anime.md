@@ -9,7 +9,7 @@ An anime video titled 「伸び～る猫」 (stretchy cat). A girl in a blue kim
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@pan_soramame_da](https://x.com/pan_soramame_da) |
-| Original post | 53k views · 1.9k likes · 293 reposts · 323 bookmarks · 28 replies (as of 2026-12-15) |
+| Original post | 62k views · 2.2k likes · 325 reposts · 367 bookmarks · 31 replies (as of 2026-12-16) |
 
 ## Output
 
