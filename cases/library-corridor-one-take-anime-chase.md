@@ -9,7 +9,7 @@ A one-take anime sequence: a girl with glasses runs through a library corridor l
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ponyodong](https://x.com/ponyodong) |
-| Original post | 7.5k views · 15 likes · 0 reposts · 0 bookmarks · 2 replies (as of 2026-12-15) |
+| Original post | 8.1k views · 17 likes · 0 reposts · 0 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 

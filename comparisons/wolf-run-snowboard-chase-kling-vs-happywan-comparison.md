@@ -9,7 +9,7 @@ A stacked comparison titled WOLF RUN: panels labeled HIGGSFIELD KLING 4.5 and HA
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@0xbisc](https://x.com/0xbisc) |
-| Original post | 4.5k views · 61 likes · 2 reposts · 37 bookmarks · 4 replies (as of 2026-12-15) |
+| Original post | 5.3k views · 70 likes · 3 reposts · 48 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Side-by-side output
 

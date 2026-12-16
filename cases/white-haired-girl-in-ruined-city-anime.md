@@ -9,7 +9,7 @@ An anime video: a white-haired girl in a black coat faces a bald masked fighter 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 11k views · 227 likes · 36 reposts · 172 bookmarks · 0 replies (as of 2026-12-15) |
+| Original post | 17k views · 239 likes · 38 reposts · 176 bookmarks · 0 replies (as of 2026-12-16) |
 
 ## Output
 

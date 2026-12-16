@@ -9,7 +9,7 @@ A split video with an ink-painting style animation on top and manga panels below
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@0xRhinoX](https://x.com/0xRhinoX) |
-| Original post | 3.5k views · 84 likes · 56 reposts · 58 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 3.9k views · 91 likes · 58 reposts · 60 bookmarks · 10 replies (as of 2026-12-16) |
 
 ## Output
 

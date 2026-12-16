@@ -9,7 +9,7 @@ A split video with the color anime on top and manga panels below: a white-haired
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@starmexxx](https://x.com/starmexxx) |
-| Original post | 7.6k views · 27 likes · 2 reposts · 9 bookmarks · 8 replies (as of 2026-12-15) |
+| Original post | 15k views · 28 likes · 2 reposts · 9 bookmarks · 8 replies (as of 2026-12-16) |
 
 ## Output
 
