@@ -9,7 +9,7 @@ An anime-style fight between Masoud Roshanpajouh and Mohammad Khordadian. Made w
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MatinSenPai](https://x.com/MatinSenPai) |
-| Original post | 9.2k views · 233 likes · 4 reposts · 45 bookmarks · 17 replies (as of 2026-12-16) |
+| Original post | 16k views · 366 likes · 4 reposts · 74 bookmarks · 19 replies (as of 2026-12-17) |
 
 ## Output
 
