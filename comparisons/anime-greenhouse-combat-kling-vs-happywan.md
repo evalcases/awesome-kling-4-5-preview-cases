@@ -9,7 +9,7 @@ A split-screen comparison of anime-style combat in a glass greenhouse with vine-
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ai_uncovered](https://x.com/ai_uncovered) |
-| Original post | 55k views · 13 likes · 13 reposts · 8 bookmarks · 7 replies (as of 2026-12-16) |
+| Original post | 55k views · 23 likes · 22 reposts · 9 bookmarks · 10 replies (as of 2026-12-17) |
 
 ## Side-by-side output
 

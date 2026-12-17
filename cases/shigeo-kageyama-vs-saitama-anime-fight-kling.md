@@ -9,7 +9,7 @@ An anime fight between Shigeo Kageyama and Saitama, with energy effects, fast ex
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 241k views · 7.2k likes · 630 reposts · 2.5k bookmarks · 127 replies (as of 2026-12-16) |
+| Original post | 241k views · 7.2k likes · 630 reposts · 2.5k bookmarks · 127 replies (as of 2026-12-17) |
 
 ## Output
 
