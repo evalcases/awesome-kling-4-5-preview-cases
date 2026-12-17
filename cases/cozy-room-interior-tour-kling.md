@@ -9,7 +9,7 @@ A tour of a cozy, warmly lit room with large windows, lamps and a bed at night. 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@hasamaru_studio](https://x.com/hasamaru_studio) |
-| Original post | 2.6k views · 99 likes · 5 reposts · 19 bookmarks · 0 replies (as of 2026-12-16) |
+| Original post | 3.3k views · 129 likes · 7 reposts · 22 bookmarks · 0 replies (as of 2026-12-17) |
 
 ## Output
 

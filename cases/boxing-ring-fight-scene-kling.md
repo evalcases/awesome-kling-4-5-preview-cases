@@ -9,7 +9,7 @@ A clay-style boxing match in a crowded ring, with exaggerated spectators and fig
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@techhalla](https://x.com/techhalla) |
-| Original post | 5.6k views · 79 likes · 14 reposts · 22 bookmarks · 8 replies (as of 2026-12-16) |
+| Original post | 9k views · 124 likes · 20 reposts · 35 bookmarks · 12 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A fast-cut montage of animated shots, including a small creature and a rabbit-li
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@maxescu](https://x.com/maxescu) |
-| Original post | 4.3k views · 94 likes · 9 reposts · 58 bookmarks · 13 replies (as of 2026-12-16) |
+| Original post | 5.6k views · 125 likes · 11 reposts · 73 bookmarks · 18 replies (as of 2026-12-17) |
 
 ## Output
 
