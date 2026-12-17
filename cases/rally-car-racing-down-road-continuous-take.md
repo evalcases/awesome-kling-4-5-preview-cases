@@ -9,7 +9,7 @@ A rally car races down a mountain road in one continuous take, kicking up dust a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@zentalksai](https://x.com/zentalksai) |
-| Original post | 6k views · 6 likes · 0 reposts · 7 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 9.2k views · 6 likes · 0 reposts · 7 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Output
 

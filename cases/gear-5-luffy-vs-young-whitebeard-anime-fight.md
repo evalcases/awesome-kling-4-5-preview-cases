@@ -9,7 +9,7 @@ An anime fight between Gear 5 Luffy and young Whitebeard, made with GPT-6.3 Astr
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@0xnicc0](https://x.com/0xnicc0) |
-| Original post | 3.2k views · 46 likes · 1 reposts · 33 bookmarks · 0 replies (as of 2026-12-16) |
+| Original post | 9.6k views · 115 likes · 5 reposts · 56 bookmarks · 2 replies (as of 2026-12-17) |
 
 ## Output
 

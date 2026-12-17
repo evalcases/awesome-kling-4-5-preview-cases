@@ -9,7 +9,7 @@ A dark fantasy anime scene from the author's series, with swirling vortex effect
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@DreamsHor1zon](https://x.com/DreamsHor1zon) |
-| Original post | 2.3k views · 149 likes · 19 reposts · 34 bookmarks · 13 replies (as of 2026-12-16) |
+| Original post | 3.4k views · 229 likes · 27 reposts · 47 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Output
 
