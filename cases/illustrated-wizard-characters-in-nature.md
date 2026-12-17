@@ -9,7 +9,7 @@ An illustrated animation of whimsical nature scenes: a pale creature on a tree b
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@GlitterPixely](https://x.com/GlitterPixely) |
-| Original post | 29k views · 1.1k likes · 110 reposts · 352 bookmarks · 49 replies (as of 2026-12-16) |
+| Original post | 30k views · 1.2k likes · 112 reposts · 358 bookmarks · 50 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An anime test clip: a girl in blue sits among candles and hanging lanterns in a 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kiuzyx](https://x.com/kiuzyx) |
-| Original post | 5.7k views · 100 likes · 11 reposts · 28 bookmarks · 16 replies (as of 2026-12-16) |
+| Original post | 6.1k views · 103 likes · 12 reposts · 29 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Output
 

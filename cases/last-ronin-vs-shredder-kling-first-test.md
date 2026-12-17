@@ -9,7 +9,7 @@ A hand-drawn, heavily textured animated fight between a turtle ninja, the Last R
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Goyart_studio](https://x.com/Goyart_studio) |
-| Original post | 2.8k views · 145 likes · 21 reposts · 49 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 38k views · 1.8k likes · 253 reposts · 640 bookmarks · 30 replies (as of 2026-12-17) |
 
 ## Output
 
