@@ -9,7 +9,7 @@ A cinematic continuous shot: a man stands in a dark control room surrounded by a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@AIFrontliner](https://x.com/AIFrontliner) |
-| Original post | 68k views · 281 likes · 40 reposts · 55 bookmarks · 2 replies (as of 2026-12-16) |
+| Original post | 69k views · 280 likes · 39 reposts · 57 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A split video with the color anime on top and manga panels below: a girl with a 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@igus_ai](https://x.com/igus_ai) |
-| Original post | 18k views · 138 likes · 5 reposts · 9 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 18k views · 138 likes · 5 reposts · 9 bookmarks · 4 replies (as of 2026-12-17) |
 
 ## Output
 

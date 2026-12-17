@@ -9,7 +9,7 @@ A split video with the color anime on top and the black-and-white manga panels b
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@romanftp](https://x.com/romanftp) |
-| Original post | 5.1k views · 15 likes · 9 reposts · 12 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 5.2k views · 15 likes · 9 reposts · 12 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

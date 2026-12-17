@@ -9,7 +9,7 @@ A split video with the animated scene on top and manga panels below: a storm wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@angeldot_](https://x.com/angeldot_) |
-| Original post | 32k views · 182 likes · 4 reposts · 8 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 32k views · 175 likes · 4 reposts · 8 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

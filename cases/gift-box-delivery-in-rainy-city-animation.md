@@ -9,7 +9,7 @@ A split video with the animated scene on top and manga panels below: a young man
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sebasfelype](https://x.com/sebasfelype) |
-| Original post | 22k views · 177 likes · 6 reposts · 149 bookmarks · 3 replies (as of 2026-12-16) |
+| Original post | 23k views · 172 likes · 6 reposts · 149 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 
