@@ -9,7 +9,7 @@ An anime action sequence: a blonde girl with a pigtail fights in a rain-soaked n
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@aoki_tosh](https://x.com/aoki_tosh) |
-| Original post | 4.8k views · 119 likes · 6 reposts · 43 bookmarks · 1 replies (as of 2026-12-16) |
+| Original post | 4.8k views · 120 likes · 6 reposts · 42 bookmarks · 1 replies (as of 2026-12-17) |
 
 ## Output
 
