@@ -9,7 +9,7 @@ A cinematic fantasy scene: a large dark dragon breathes fire over tall grass, a 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@shishirdotai](https://x.com/shishirdotai) |
-| Original post | 21k views · 687 likes · 63 reposts · 296 bookmarks · 18 replies (as of 2026-12-16) |
+| Original post | 23k views · 703 likes · 65 reposts · 299 bookmarks · 19 replies (as of 2026-12-16) |
 
 ## Output
 

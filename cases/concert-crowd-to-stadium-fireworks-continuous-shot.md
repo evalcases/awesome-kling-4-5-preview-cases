@@ -9,7 +9,7 @@ Three continuous-shot videos by the same author: a concert shot that moves from 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@marcusyul](https://x.com/marcusyul) |
-| Original post | 71k views · 109 likes · 10 reposts · 18 bookmarks · 4 replies (as of 2026-12-16) |
+| Original post | 92k views · 109 likes · 10 reposts · 18 bookmarks · 4 replies (as of 2026-12-16) |
 
 ## Output
 
