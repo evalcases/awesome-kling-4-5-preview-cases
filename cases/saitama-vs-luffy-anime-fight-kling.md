@@ -9,7 +9,7 @@ An anime battle between Saitama and Luffy: the fighters clash in a bright blue s
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@saizarkzs](https://x.com/saizarkzs) |
-| Original post | 96k views · 2.1k likes · 208 reposts · 754 bookmarks · 38 replies (as of 2026-12-16) |
+| Original post | 346k views · 4k likes · 366 reposts · 1.3k bookmarks · 79 replies (as of 2026-12-17) |
 
 ## Output
 
