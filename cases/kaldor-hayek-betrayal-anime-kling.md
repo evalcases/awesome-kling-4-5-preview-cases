@@ -9,7 +9,7 @@ A satirical anime scene presented as rare 1930s footage of Nicholas Kaldor betra
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sigmahamster2](https://x.com/sigmahamster2) |
-| Original post | 3.5k views · 103 likes · 12 reposts · 18 bookmarks · 4 replies (as of 2026-12-17) |
+| Original post | 4.4k views · 117 likes · 12 reposts · 22 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 

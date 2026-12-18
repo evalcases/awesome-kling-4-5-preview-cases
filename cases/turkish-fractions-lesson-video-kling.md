@@ -9,7 +9,7 @@ A 2 minute Turkish-language lesson video in which a teacher at a chalkboard expl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@AIMevzulari](https://x.com/AIMevzulari) |
-| Original post | 7.7k views · 58 likes · 4 reposts · 39 bookmarks · 11 replies (as of 2026-12-17) |
+| Original post | 8k views · 60 likes · 5 reposts · 39 bookmarks · 11 replies (as of 2026-12-18) |
 
 ## Output
 
