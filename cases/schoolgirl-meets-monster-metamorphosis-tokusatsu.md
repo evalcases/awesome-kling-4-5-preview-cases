@@ -9,7 +9,7 @@ A tokusatsu-style “metamorphosis” scene: a schoolgirl walking through a park
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@DTcoporation](https://x.com/DTcoporation) |
-| Original post | 19k views · 192 likes · 16 reposts · 100 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 20k views · 198 likes · 16 reposts · 103 bookmarks · 0 replies (as of 2026-12-18) |
 
 ## Output
 
