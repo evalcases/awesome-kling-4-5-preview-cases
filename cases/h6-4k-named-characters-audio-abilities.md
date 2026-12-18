@@ -9,7 +9,7 @@ Arabic-language demo where Kling 4.5 Preview invents character voices and abilit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@H6_4K](https://x.com/H6_4K) |
-| Original post | 25k views · 365 likes · 28 reposts · 176 bookmarks · 6 replies (as of 2026-12-17) |
+| Original post | 25k views · 366 likes · 28 reposts · 178 bookmarks · 6 replies (as of 2026-12-18) |
 
 ## Output
 
