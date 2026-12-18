@@ -9,7 +9,7 @@ An anime clip titled as a gloomy overtime shift: a worker lies across an office 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@kantakanta1233](https://x.com/kantakanta1233) |
-| Original post | 5.6k views · 297 likes · 37 reposts · 1 bookmarks · 5 replies (as of 2026-12-17) |
+| Original post | 7.3k views · 349 likes · 43 reposts · 1 bookmarks · 5 replies (as of 2026-12-18) |
 
 ## Output
 

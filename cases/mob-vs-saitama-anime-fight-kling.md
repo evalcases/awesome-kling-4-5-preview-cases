@@ -9,7 +9,7 @@ An anime fight between Mob and Saitama that starts at street level, lifts chunks
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@miso_bits](https://x.com/miso_bits) |
-| Original post | 16k views · 458 likes · 50 reposts · 203 bookmarks · 10 replies (as of 2026-12-17) |
+| Original post | 16k views · 458 likes · 50 reposts · 203 bookmarks · 10 replies (as of 2026-12-18) |
 
 ## Prompt
 
