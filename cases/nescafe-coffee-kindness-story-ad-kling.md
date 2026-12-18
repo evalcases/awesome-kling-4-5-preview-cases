@@ -9,7 +9,7 @@ A short story-style NESCAFÉ ad set on an autumn city street. A young woman stop
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@NayaSterling_](https://x.com/NayaSterling_) |
-| Original post | 38k views · 135 likes · 68 reposts · 5 bookmarks · 25 replies (as of 2026-12-17) |
+| Original post | 38k views · 133 likes · 67 reposts · 6 bookmarks · 25 replies (as of 2026-12-18) |
 
 ## Output
 
