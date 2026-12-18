@@ -9,7 +9,7 @@ An anime fight between Luffy and Akainu ending in a magma fist clash. Made with 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sofey_AI](https://x.com/Sofey_AI) |
-| Original post | 4.4k views · 242 likes · 72 reposts · 128 bookmarks · 2 replies (as of 2026-12-17) |
+| Original post | 4.9k views · 245 likes · 73 reposts · 128 bookmarks · 2 replies (as of 2026-12-18) |
 
 ## Output
 

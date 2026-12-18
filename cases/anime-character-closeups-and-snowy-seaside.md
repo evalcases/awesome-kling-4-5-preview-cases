@@ -9,7 +9,7 @@ Close-ups of an anime boy's wide eyes, a small figure in red in the snow, and a 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@azed_ai](https://x.com/azed_ai) |
-| Original post | 21k views · 267 likes · 30 reposts · 91 bookmarks · 24 replies (as of 2026-12-17) |
+| Original post | 23k views · 271 likes · 30 reposts · 93 bookmarks · 24 replies (as of 2026-12-18) |
 
 ## Output
 

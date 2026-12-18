@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime action scene from One Punch Man, with Saitama facing a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 21k views · 908 likes · 117 reposts · 416 bookmarks · 15 replies (as of 2026-12-17) |
+| Original post | 24k views · 940 likes · 121 reposts · 432 bookmarks · 15 replies (as of 2026-12-18) |
 
 ## Output
 

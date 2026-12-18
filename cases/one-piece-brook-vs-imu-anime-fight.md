@@ -9,7 +9,7 @@ An anime-style fight from One Piece chapter 1202, Brook vs Imu: a swordsman in a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 124k views · 730 likes · 47 reposts · 247 bookmarks · 25 replies (as of 2026-12-17) |
+| Original post | 126k views · 734 likes · 47 reposts · 251 bookmarks · 25 replies (as of 2026-12-18) |
 
 ## Output
 
