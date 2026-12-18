@@ -9,7 +9,7 @@ An anime fight between Gojo Satoru and Killua with red and blue energy effects, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Cia0_exe](https://x.com/Cia0_exe) |
-| Original post | 4.3k views · 120 likes · 23 reposts · 59 bookmarks · 7 replies (as of 2026-12-17) |
+| Original post | 4.7k views · 126 likes · 24 reposts · 64 bookmarks · 7 replies (as of 2026-12-17) |
 
 ## Output
 

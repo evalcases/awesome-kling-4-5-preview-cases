@@ -9,7 +9,7 @@ A Dragon Ball anime animation of Goku vs Beerus with the Super Dragon Ball Heroe
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@tortu_le](https://x.com/tortu_le) |
-| Original post | 70k views · 2k likes · 170 reposts · 779 bookmarks · 31 replies (as of 2026-12-17) |
+| Original post | 151k views · 3.6k likes · 307 reposts · 1.4k bookmarks · 38 replies (as of 2026-12-17) |
 
 ## Output
 

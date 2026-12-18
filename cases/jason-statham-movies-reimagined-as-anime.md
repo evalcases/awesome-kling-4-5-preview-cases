@@ -9,7 +9,7 @@ Scenes imagining Jason Statham movies as anime, with a suited bald character at 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MiguelMaestroIA](https://x.com/MiguelMaestroIA) |
-| Original post | 6.2k views · 47 likes · 6 reposts · 24 bookmarks · 3 replies (as of 2026-12-17) |
+| Original post | 6.8k views · 51 likes · 6 reposts · 25 bookmarks · 3 replies (as of 2026-12-17) |
 
 ## Output
 

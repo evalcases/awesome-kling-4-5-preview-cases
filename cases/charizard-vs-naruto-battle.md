@@ -9,7 +9,7 @@ A battle between Charizard, breathing fire, and Naruto in a rocky canyon, made w
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sports_Multiver](https://x.com/Sports_Multiver) |
-| Original post | 7.9k views · 134 likes · 17 reposts · 57 bookmarks · 0 replies (as of 2026-12-17) |
+| Original post | 8.3k views · 135 likes · 17 reposts · 56 bookmarks · 0 replies (as of 2026-12-17) |
 
 ## Output
 
