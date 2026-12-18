@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime action clip of Pokemon fighting each other at full spe
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@nanyuan0412](https://x.com/nanyuan0412) |
-| Original post | 28k views · 781 likes · 119 reposts · 301 bookmarks · 9 replies (as of 2026-12-17) |
+| Original post | 29k views · 787 likes · 120 reposts · 303 bookmarks · 9 replies (as of 2026-12-18) |
 
 ## Output
 

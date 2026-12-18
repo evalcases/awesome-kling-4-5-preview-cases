@@ -13,7 +13,7 @@ A Cowboy Bebop-style animated opening about the author's Twitter account, with a
 
 ## Output
 
-[![Cowboy Bebop-Style Opening About a Twitter Account — watch on EvalCases](https://files.evalcases.com/cases/cowboy-bebop-style-opening-twitter-account-kling/x-poster-3d20436afab8.jpg)](https://www.evalcases.com/cases/cowboy-bebop-style-opening-twitter-account-kling)
+[![Cowboy Bebop-Style Opening About a Twitter Account — watch on EvalCases](https://files.evalcases.com/cases/cowboy-bebop-style-opening-twitter-account-kling/poster-2b4049c69943.jpg)](https://www.evalcases.com/cases/cowboy-bebop-style-opening-twitter-account-kling)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/cowboy-bebop-style-opening-twitter-account-kling)
 

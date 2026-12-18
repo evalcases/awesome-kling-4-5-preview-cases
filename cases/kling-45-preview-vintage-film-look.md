@@ -9,7 +9,7 @@ Two Kling 4.5 Preview early-look clips with nostalgic old-movie atmosphere and d
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@i](https://x.com/i) |
-| Original post | 28k views · 67 likes · 7 reposts · 8 bookmarks · 40 replies (as of 2026-12-17) |
+| Original post | 28k views · 67 likes · 7 reposts · 8 bookmarks · 40 replies (as of 2026-12-18) |
 
 ## Output
 
