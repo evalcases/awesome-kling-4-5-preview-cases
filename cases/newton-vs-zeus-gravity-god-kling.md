@@ -9,7 +9,7 @@ An anime-style clip credited to Kling 4.5 Preview in which Newton, biting an app
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 76k views · 1.6k likes · 184 reposts · 616 bookmarks · 18 replies (as of 2026-12-18) |
+| Original post | 258k views · 4.7k likes · 414 reposts · 1.6k bookmarks · 45 replies (as of 2026-12-18) |
 
 ## Output
 

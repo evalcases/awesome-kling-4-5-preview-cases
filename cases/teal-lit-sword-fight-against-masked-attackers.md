@@ -9,7 +9,7 @@ A 45-second sword fight in one generation, set in a teal-lit industrial space wh
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@IssaCheckmate](https://x.com/IssaCheckmate) |
-| Original post | 71k views · 1.3k likes · 139 reposts · 512 bookmarks · 112 replies (as of 2026-12-18) |
+| Original post | 78k views · 1.4k likes · 151 reposts · 535 bookmarks · 117 replies (as of 2026-12-18) |
 
 ## Output
 
