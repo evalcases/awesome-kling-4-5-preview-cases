@@ -9,7 +9,7 @@ Part 3 of the author's One Punch Man tests made with Kling 4.5 preview at 480p f
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Gamerpc305](https://x.com/Gamerpc305) |
-| Original post | 4.2k views · 102 likes · 10 reposts · 44 bookmarks · 3 replies (as of 2026-12-17) |
+| Original post | 4.3k views · 101 likes · 9 reposts · 44 bookmarks · 3 replies (as of 2026-12-18) |
 
 ## Output
 

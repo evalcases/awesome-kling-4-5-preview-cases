@@ -9,7 +9,7 @@ A fantasy short film, The Exiled Prince, about a prince who came back for his th
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@0kncn](https://x.com/0kncn) |
-| Original post | 4.5k views · 163 likes · 13 reposts · 88 bookmarks · 8 replies (as of 2026-12-17) |
+| Original post | 4.6k views · 164 likes · 14 reposts · 89 bookmarks · 8 replies (as of 2026-12-18) |
 
 ## Prompt
 
