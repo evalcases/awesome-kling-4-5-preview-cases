@@ -9,7 +9,7 @@ A Kling 4.5 Preview animation of Gengar unleashed, with fiery purple energy, exp
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@nanyuan0412](https://x.com/nanyuan0412) |
-| Original post | 19k views · 107 likes · 16 reposts · 38 bookmarks · 1 replies (as of 2026-12-18) |
+| Original post | 19k views · 108 likes · 16 reposts · 38 bookmarks · 1 replies (as of 2026-12-19) |
 
 ## Output
 
