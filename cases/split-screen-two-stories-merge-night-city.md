@@ -9,7 +9,7 @@ A 45-second anime-style video in which two separate stories play side by side on
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ICO_AIvideo](https://x.com/ICO_AIvideo) |
-| Original post | 8.6k views · 67 likes · 6 reposts · 24 bookmarks · 2 replies (as of 2026-12-18) |
+| Original post | 9.1k views · 67 likes · 6 reposts · 25 bookmarks · 2 replies (as of 2026-12-19) |
 
 ## Output
 

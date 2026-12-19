@@ -9,7 +9,7 @@ A dark, gothic anime sequence made with Kling 4.5 Preview on OpenArt: a black-ha
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@D_studioproject](https://x.com/D_studioproject) |
-| Original post | 6.3k views · 72 likes · 1 reposts · 4 bookmarks · 2 replies (as of 2026-12-18) |
+| Original post | 15k views · 114 likes · 3 reposts · 8 bookmarks · 4 replies (as of 2026-12-19) |
 
 ## Output
 
