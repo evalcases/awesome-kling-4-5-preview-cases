@@ -9,7 +9,7 @@ A 2D anime fight in which red-caped fighters clash among rocks and water, with t
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Marshal_ai](https://x.com/Marshal_ai) |
-| Original post | 22k views · 178 likes · 8 reposts · 7 bookmarks · 19 replies (as of 2026-12-18) |
+| Original post | 23k views · 182 likes · 10 reposts · 8 bookmarks · 26 replies (as of 2026-12-19) |
 
 ## Output
 
