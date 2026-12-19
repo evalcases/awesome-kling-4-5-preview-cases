@@ -9,7 +9,7 @@ A fantasy battle video of warriors fighting a giant creature under a red sunset 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@koldo2k](https://x.com/koldo2k) |
-| Original post | 5.9k views · 186 likes · 15 reposts · 69 bookmarks · 10 replies (as of 2026-12-18) |
+| Original post | 6.1k views · 190 likes · 16 reposts · 73 bookmarks · 10 replies (as of 2026-12-19) |
 
 ## Output
 
