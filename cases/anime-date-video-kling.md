@@ -9,7 +9,7 @@ A cute anime date video of an anime girl, made with Kling 4.5 Preview; the autho
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) |
-| Original post | 6.3k views · 379 likes · 35 reposts · 64 bookmarks · 14 replies (as of 2026-12-18) |
+| Original post | 6.6k views · 385 likes · 36 reposts · 66 bookmarks · 14 replies (as of 2026-12-19) |
 
 ## Output
 
