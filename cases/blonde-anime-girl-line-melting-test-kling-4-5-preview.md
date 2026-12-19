@@ -9,7 +9,7 @@ Test no. 15 of whether Kling 4.5 Preview melts line art. The author concludes it
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@LacunaAssassin](https://x.com/LacunaAssassin) |
-| Original post | 4.3k views · 238 likes · 15 reposts · 92 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 222k views · 11k likes · 613 reposts · 4.3k bookmarks · 56 replies (as of 2026-12-19) |
 
 ## Output
 
