@@ -9,7 +9,7 @@ An anime-style fight in which Saitama faces a huge blue dragon-like monster amid
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 453k views · 4.9k likes · 451 reposts · 1.9k bookmarks · 69 replies (as of 2026-12-18) |
+| Original post | 465k views · 5k likes · 454 reposts · 2k bookmarks · 69 replies (as of 2026-12-19) |
 
 ## Output
 

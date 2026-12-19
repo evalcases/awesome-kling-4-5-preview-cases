@@ -9,7 +9,7 @@ An anime sequence testing typography: stylized characters with glowing swords, s
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@GlitterPixely](https://x.com/GlitterPixely) |
-| Original post | 7k views · 221 likes · 16 reposts · 113 bookmarks · 18 replies (as of 2026-12-18) |
+| Original post | 7.1k views · 221 likes · 16 reposts · 114 bookmarks · 18 replies (as of 2026-12-19) |
 
 ## Prompt
 
