@@ -9,7 +9,7 @@ A martial-arts fight between Colonel Sanders and Ronald McDonald in a courtyard,
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 3.3k views · 297 likes · 108 reposts · 102 bookmarks · 4 replies (as of 2026-12-18) |
+| Original post | 1.2M views · 30k likes · 4.4k reposts · 8.3k bookmarks · 378 replies (as of 2026-12-19) |
 
 ## Output
 
