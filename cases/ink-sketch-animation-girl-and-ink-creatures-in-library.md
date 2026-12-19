@@ -9,7 +9,7 @@ A black-and-white ink-sketch animation in which a wide-eyed girl with twin tails
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@HAL2400_AI](https://x.com/HAL2400_AI) |
-| Original post | 10k views · 237 likes · 29 reposts · 103 bookmarks · 4 replies (as of 2026-12-18) |
+| Original post | 10k views · 239 likes · 29 reposts · 103 bookmarks · 4 replies (as of 2026-12-19) |
 
 ## Output
 

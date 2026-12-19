@@ -9,7 +9,7 @@ A monochrome anime bunny-girl dancing, generated directly at 1080p from a rough 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 46k views · 593 likes · 66 reposts · 231 bookmarks · 0 replies (as of 2026-12-18) |
+| Original post | 47k views · 602 likes · 67 reposts · 234 bookmarks · 0 replies (as of 2026-12-19) |
 
 ## Output
 
