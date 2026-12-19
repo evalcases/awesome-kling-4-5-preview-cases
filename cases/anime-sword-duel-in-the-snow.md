@@ -9,7 +9,7 @@ An anime sword fight in falling snow: a white-haired swordsman and a dark-haired
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Dani__oros](https://x.com/Dani__oros) |
-| Original post | 5.5k views · 98 likes · 4 reposts · 41 bookmarks · 8 replies (as of 2026-12-18) |
+| Original post | 5.7k views · 99 likes · 4 reposts · 41 bookmarks · 8 replies (as of 2026-12-19) |
 
 ## Output
 

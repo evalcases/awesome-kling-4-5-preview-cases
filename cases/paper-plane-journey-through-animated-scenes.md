@@ -9,7 +9,7 @@ An animated journey following a paper plane: it glides over tiled rooftops, a to
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 24k views · 317 likes · 54 reposts · 239 bookmarks · 4 replies (as of 2026-12-18) |
+| Original post | 24k views · 316 likes · 54 reposts · 238 bookmarks · 4 replies (as of 2026-12-19) |
 
 ## Output
 
