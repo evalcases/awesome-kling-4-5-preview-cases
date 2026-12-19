@@ -9,7 +9,7 @@ A dreamy, painterly animated scene of a forest with floating islands, a hanging 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@GlitterPixely](https://x.com/GlitterPixely) |
-| Original post | 6.1k views · 213 likes · 17 reposts · 56 bookmarks · 15 replies (as of 2026-12-19) |
+| Original post | 6.2k views · 216 likes · 17 reposts · 57 bookmarks · 15 replies (as of 2026-12-19) |
 
 ## Output
 
