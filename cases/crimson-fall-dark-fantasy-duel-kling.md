@@ -9,7 +9,7 @@ A dark-fantasy duel between fighters, made with Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Dustfinger2077](https://x.com/Dustfinger2077) |
-| Original post | 80k views · 2.5k likes · 219 reposts · 917 bookmarks · 77 replies (as of 2026-12-19) |
+| Original post | 86k views · 2.7k likes · 229 reposts · 961 bookmarks · 79 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An anime animation of the God Valley fight in One Piece, with Rocks D. Xebec, Go
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 1.2M views · 4.7k likes · 374 reposts · 1.7k bookmarks · 29 replies (as of 2026-12-19) |
+| Original post | 1.2M views · 4.8k likes · 389 reposts · 1.8k bookmarks · 31 replies (as of 2026-12-20) |
 
 ## Output
 

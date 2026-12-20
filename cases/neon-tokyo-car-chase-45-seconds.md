@@ -9,7 +9,7 @@ A 45-second car chase through neon-lit Tokyo with the driver, the drifts and an 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@twetsfyp](https://x.com/twetsfyp) |
-| Original post | 94k views · 172 likes · 4 reposts · 34 bookmarks · 5 replies (as of 2026-12-19) |
+| Original post | 94k views · 171 likes · 4 reposts · 34 bookmarks · 5 replies (as of 2026-12-20) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Three Kling 4.5 Preview clips from the author: a close-up fight between men in b
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DataChaz](https://x.com/DataChaz) |
-| Original post | 7.5k views · 57 likes · 6 reposts · 3 bookmarks · 10 replies (as of 2026-12-19) |
+| Original post | 7.5k views · 57 likes · 6 reposts · 3 bookmarks · 10 replies (as of 2026-12-20) |
 
 ## Output
 
