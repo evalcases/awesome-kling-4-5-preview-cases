@@ -9,7 +9,7 @@ An anime kunoichi caught in spider silk hangs from a tree branch in a dim, misty
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kinbaku_jack](https://x.com/kinbaku_jack) |
-| Original post | 21k views · 837 likes · 52 reposts · 535 bookmarks · 6 replies (as of 2026-12-19) |
+| Original post | 24k views · 885 likes · 58 reposts · 579 bookmarks · 6 replies (as of 2026-12-20) |
 
 ## Output
 
