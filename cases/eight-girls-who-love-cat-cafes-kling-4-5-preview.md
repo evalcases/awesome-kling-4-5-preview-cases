@@ -9,7 +9,7 @@ An animated illustration of eight girls who love cat cafes, with cats around the
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 47k views · 1.5k likes · 208 reposts · 453 bookmarks · 36 replies (as of 2026-12-19) |
+| Original post | 57k views · 1.8k likes · 227 reposts · 540 bookmarks · 38 replies (as of 2026-12-20) |
 
 ## Output
 

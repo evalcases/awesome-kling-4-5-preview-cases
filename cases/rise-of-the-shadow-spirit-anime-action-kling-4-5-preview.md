@@ -9,7 +9,7 @@ An anime action sequence, The Rise of the Shadow Spirit, made with Kling 4.5 Pre
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AmControo](https://x.com/AmControo) |
-| Original post | 78k views · 544 likes · 90 reposts · 135 bookmarks · 50 replies (as of 2026-12-19) |
+| Original post | 88k views · 544 likes · 91 reposts · 136 bookmarks · 52 replies (as of 2026-12-20) |
 
 ## Output
 
