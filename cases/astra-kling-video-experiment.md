@@ -9,7 +9,7 @@ An anime-style clip of a purple-haired villain with glowing purple crystal ears,
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@luizao_editor](https://x.com/luizao_editor) |
-| Original post | 77k views · 1.4k likes · 82 reposts · 369 bookmarks · 16 replies (as of 2026-12-19) |
+| Original post | 78k views · 1.5k likes · 85 reposts · 375 bookmarks · 16 replies (as of 2026-12-20) |
 
 ## Output
 

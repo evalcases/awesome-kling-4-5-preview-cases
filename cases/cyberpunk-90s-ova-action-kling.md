@@ -9,7 +9,7 @@ A cyberpunk action sequence in the style of 1990s sci-fi OVAs, with teal-lit cha
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 67k views · 2.2k likes · 270 reposts · 949 bookmarks · 83 replies (as of 2026-12-19) |
+| Original post | 68k views · 2.2k likes · 273 reposts · 950 bookmarks · 83 replies (as of 2026-12-20) |
 
 ## Output
 
