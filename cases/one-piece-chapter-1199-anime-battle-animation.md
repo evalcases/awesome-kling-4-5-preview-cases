@@ -9,7 +9,7 @@ An anime-style animation of One Piece chapter 1199: Sanji and other characters f
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 4.2M views · 14k likes · 751 reposts · 5.3k bookmarks · 295 replies (as of 2026-12-19) |
+| Original post | 4.2M views · 14k likes · 752 reposts · 5.3k bookmarks · 295 replies (as of 2026-12-20) |
 
 ## Output
 

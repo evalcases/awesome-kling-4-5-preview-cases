@@ -9,7 +9,7 @@ Two Kling 4.5 Preview clips: a rain-streaked storefront look-in and a wide block
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@E_s_h_a__](https://x.com/E_s_h_a__) |
-| Original post | 51k views · 143 likes · 0 reposts · 3 bookmarks · 1 replies (as of 2026-12-19) |
+| Original post | 51k views · 139 likes · 0 reposts · 3 bookmarks · 1 replies (as of 2026-12-20) |
 
 ## Output
 
