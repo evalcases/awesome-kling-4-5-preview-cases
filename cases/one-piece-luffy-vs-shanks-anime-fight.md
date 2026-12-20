@@ -9,7 +9,7 @@ An anime-style One Piece fight between Luffy and Shanks, with close-ups of Luffy
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@K1Motion1](https://x.com/K1Motion1) |
-| Original post | 124k views · 1.1k likes · 83 reposts · 474 bookmarks · 36 replies (as of 2026-12-19) |
+| Original post | 125k views · 1.1k likes · 84 reposts · 475 bookmarks · 36 replies (as of 2026-12-20) |
 
 ## Output
 
