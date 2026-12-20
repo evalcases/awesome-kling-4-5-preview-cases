@@ -9,7 +9,7 @@ An anime cinematic fantasy action video. It opens on a white flower in a moss-co
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@imhealmachine](https://x.com/imhealmachine) |
-| Original post | 34k views · 1.5k likes · 117 reposts · 626 bookmarks · 30 replies (as of 2026-12-19) |
+| Original post | 35k views · 1.5k likes · 117 reposts · 624 bookmarks · 30 replies (as of 2026-12-20) |
 
 ## Prompt
 
