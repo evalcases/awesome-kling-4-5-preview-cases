@@ -9,7 +9,7 @@ An action sequence drawn in a colored-pencil sketch style: a stone giant swings,
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@8bit_e](https://x.com/8bit_e) |
-| Original post | 40k views · 1.3k likes · 191 reposts · 342 bookmarks · 40 replies (as of 2026-12-19) |
+| Original post | 40k views · 1.3k likes · 192 reposts · 338 bookmarks · 40 replies (as of 2026-12-20) |
 
 ## Output
 
