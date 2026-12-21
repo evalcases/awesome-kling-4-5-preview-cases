@@ -9,7 +9,7 @@ A 100-second Jujutsu Kaisen Modulo fight between Yuji and Mahito with subtitled 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@neon_rbx](https://x.com/neon_rbx) |
-| Original post | 2.5M views · 27k likes · 1.5k reposts · 9.4k bookmarks · 188 replies (as of 2026-12-20) |
+| Original post | 2.5M views · 27k likes · 1.5k reposts · 9.4k bookmarks · 188 replies (as of 2026-12-21) |
 
 ## Output
 
