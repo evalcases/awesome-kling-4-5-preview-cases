@@ -9,7 +9,7 @@ A 44-second Naruto anime fight between Minato and the masked Obito across night-
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@liyue_ai](https://x.com/liyue_ai) |
-| Original post | 23k views · 279 likes · 31 reposts · 128 bookmarks · 8 replies (as of 2026-12-21) |
+| Original post | 24k views · 281 likes · 32 reposts · 133 bookmarks · 8 replies (as of 2026-12-21) |
 
 ## Output
 
