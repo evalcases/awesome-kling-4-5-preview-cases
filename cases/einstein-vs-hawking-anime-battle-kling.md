@@ -9,7 +9,7 @@ An anime-style battle between Einstein and Hawking: Einstein races through a cit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@saizarkzs](https://x.com/saizarkzs) |
-| Original post | 857k views · 16k likes · 1.5k reposts · 4.5k bookmarks · 199 replies (as of 2026-12-20) |
+| Original post | 870k views · 16k likes · 1.5k reposts · 4.5k bookmarks · 199 replies (as of 2026-12-21) |
 
 ## Output
 
