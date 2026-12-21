@@ -9,7 +9,7 @@ A short anime-style video of small cat-like creatures standing in grassy meadows
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@BoshoffWiehan](https://x.com/BoshoffWiehan) |
-| Original post | 50k views · 1.3k likes · 176 reposts · 369 bookmarks · 6 replies (as of 2026-12-20) |
+| Original post | 51k views · 1.3k likes · 178 reposts · 369 bookmarks · 6 replies (as of 2026-12-21) |
 
 ## Output
 
