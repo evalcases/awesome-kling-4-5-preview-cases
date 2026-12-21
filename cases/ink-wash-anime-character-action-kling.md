@@ -9,7 +9,7 @@ An ink-wash style anime clip with a close-up of a character's eye and a figure i
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@hanagasa_ai](https://x.com/hanagasa_ai) |
-| Original post | 5.6k views · 226 likes · 11 reposts · 58 bookmarks · 1 replies (as of 2026-12-20) |
+| Original post | 5.7k views · 226 likes · 11 reposts · 58 bookmarks · 1 replies (as of 2026-12-21) |
 
 ## Output
 

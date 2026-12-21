@@ -9,7 +9,7 @@ A high-speed battle animation of a chibi character against ten legendary Chinese
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) |
-| Original post | 6.4k views · 108 likes · 90 reposts · 2 bookmarks · 0 replies (as of 2026-12-20) |
+| Original post | 6.5k views · 108 likes · 90 reposts · 2 bookmarks · 0 replies (as of 2026-12-21) |
 
 ## Output
 
