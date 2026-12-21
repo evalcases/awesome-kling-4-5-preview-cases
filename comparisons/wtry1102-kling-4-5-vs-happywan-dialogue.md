@@ -9,7 +9,7 @@ A side-by-side comparison of Kling 4.5 Preview and HappyWan generating the same 
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@wtry1102](https://x.com/wtry1102) |
-| Original post | 34k views · 426 likes · 39 reposts · 276 bookmarks · 7 replies (as of 2026-12-20) |
+| Original post | 35k views · 435 likes · 41 reposts · 282 bookmarks · 7 replies (as of 2026-12-21) |
 
 ## Side-by-side output
 

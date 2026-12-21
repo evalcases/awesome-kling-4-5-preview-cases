@@ -9,7 +9,7 @@ A high-intensity fan-made superhero anime fight between Invincible and Conquest 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@YapayZekaSerisi](https://x.com/YapayZekaSerisi) |
-| Original post | 80k views · 2.3k likes · 163 reposts · 859 bookmarks · 42 replies (as of 2026-12-20) |
+| Original post | 82k views · 2.3k likes · 167 reposts · 871 bookmarks · 42 replies (as of 2026-12-21) |
 
 ## Output
 

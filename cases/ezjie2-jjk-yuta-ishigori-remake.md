@@ -9,7 +9,7 @@ A 45-second text-to-video 480p draft remake of the Jujutsu Kaisen S3 finale figh
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ezjie2](https://x.com/Ezjie2) |
-| Original post | 264k views · 2k likes · 99 reposts · 892 bookmarks · 29 replies (as of 2026-12-20) |
+| Original post | 279k views · 2.1k likes · 103 reposts · 927 bookmarks · 30 replies (as of 2026-12-21) |
 
 ## Output
 

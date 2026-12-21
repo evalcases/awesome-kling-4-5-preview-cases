@@ -9,7 +9,7 @@ A dynamic 45-second 2D anime basketball 1-on-1 sequence with aggressive fisheye 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ryuki_Yano](https://x.com/Ryuki_Yano) |
-| Original post | 33k views · 220 likes · 18 reposts · 118 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 33k views · 220 likes · 18 reposts · 118 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Output
 

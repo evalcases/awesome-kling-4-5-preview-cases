@@ -9,7 +9,7 @@ A 45-second single-generation dark-fantasy Monkey King epic with 12 escalating s
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@TanLuAI](https://x.com/TanLuAI) |
-| Original post | 3.8k views · 55 likes · 15 reposts · 28 bookmarks · 5 replies (as of 2026-12-20) |
+| Original post | 4.2k views · 61 likes · 16 reposts · 31 bookmarks · 5 replies (as of 2026-12-21) |
 
 ## Prompt
 
