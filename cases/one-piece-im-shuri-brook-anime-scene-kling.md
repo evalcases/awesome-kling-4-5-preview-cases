@@ -9,7 +9,7 @@ An anime scene from One Piece chapter 1202, presented by the author as spoilers 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 131k views · 1.3k likes · 124 reposts · 504 bookmarks · 12 replies (as of 2026-12-20) |
+| Original post | 136k views · 1.3k likes · 129 reposts · 519 bookmarks · 12 replies (as of 2026-12-21) |
 
 ## Output
 

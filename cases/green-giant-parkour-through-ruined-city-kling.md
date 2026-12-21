@@ -9,7 +9,7 @@ A video of a huge green humanoid figure leaping and parkouring between ruined hi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@mdmadeit](https://x.com/mdmadeit) |
-| Original post | 492k views · 5.3k likes · 353 reposts · 2.3k bookmarks · 185 replies (as of 2026-12-20) |
+| Original post | 495k views · 5.3k likes · 355 reposts · 2.3k bookmarks · 186 replies (as of 2026-12-21) |
 
 ## Output
 
