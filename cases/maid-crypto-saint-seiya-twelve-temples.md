@@ -9,7 +9,7 @@ A 133-second fan-made Saint Seiya Twelve Temples battle short built from nine 15
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@maid_crypto](https://x.com/maid_crypto) |
-| Original post | 83k views · 2.3k likes · 300 reposts · 857 bookmarks · 46 replies (as of 2026-12-21) |
+| Original post | 95k views · 2.8k likes · 382 reposts · 1.1k bookmarks · 47 replies (as of 2026-12-22) |
 
 ## Output
 

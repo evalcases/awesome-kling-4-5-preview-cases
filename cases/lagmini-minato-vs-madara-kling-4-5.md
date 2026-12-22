@@ -9,7 +9,7 @@ A fast-paced fan-made anime battle between Minato and Madara generated with Klin
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@lagmini](https://x.com/lagmini) |
-| Original post | 80k views · 1.9k likes · 182 reposts · 682 bookmarks · 16 replies (as of 2026-12-21) |
+| Original post | 81k views · 1.9k likes · 183 reposts · 691 bookmarks · 16 replies (as of 2026-12-22) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An original live-action cinematic military convoy action short entered in the Kl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Diplomeme](https://x.com/Diplomeme) |
-| Original post | 12k views · 147 likes · 4 reposts · 5 bookmarks · 27 replies (as of 2026-12-21) |
+| Original post | 12k views · 147 likes · 4 reposts · 5 bookmarks · 27 replies (as of 2026-12-22) |
 
 ## Output
 
