@@ -9,7 +9,7 @@ A stacked comparison of anime fight scenes in a lava cavern: Kling 4.5 Preview o
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@raj89694](https://x.com/raj89694) |
-| Original post | 66k views · 83 likes · 7 reposts · 8 bookmarks · 19 replies (as of 2026-12-22) |
+| Original post | 67k views · 84 likes · 7 reposts · 8 bookmarks · 19 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 
