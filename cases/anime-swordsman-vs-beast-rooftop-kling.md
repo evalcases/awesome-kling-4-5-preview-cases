@@ -9,7 +9,7 @@ An anime scene made with Kling 4.5 Preview: a swordsman crouches on a tiled roof
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@vidamrr](https://x.com/vidamrr) |
-| Original post | 14k views · 69 likes · 1 reposts · 27 bookmarks · 37 replies (as of 2026-12-21) |
+| Original post | 14k views · 69 likes · 1 reposts · 27 bookmarks · 37 replies (as of 2026-12-22) |
 
 ## Output
 
