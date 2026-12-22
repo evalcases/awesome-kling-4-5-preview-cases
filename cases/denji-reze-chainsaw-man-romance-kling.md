@@ -9,7 +9,7 @@ An anime scene credited to Kling 4.5 Preview showing Denji and Reze sitting by a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 620k views · 8.9k likes · 961 reposts · 3.5k bookmarks · 68 replies (as of 2026-12-21) |
+| Original post | 628k views · 9.1k likes · 965 reposts · 3.6k bookmarks · 68 replies (as of 2026-12-22) |
 
 ## Output
 
