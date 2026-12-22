@@ -9,7 +9,7 @@ An animated illustration: a black cat holding a croquette, a girl with a basket 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 21k views · 840 likes · 155 reposts · 174 bookmarks · 18 replies (as of 2026-12-21) |
+| Original post | 21k views · 850 likes · 158 reposts · 180 bookmarks · 18 replies (as of 2026-12-22) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An anime short with a director shouting through a megaphone, characters in red j
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Agonyframe](https://x.com/Agonyframe) |
-| Original post | 256k views · 6.8k likes · 548 reposts · 3.2k bookmarks · 45 replies (as of 2026-12-21) |
+| Original post | 258k views · 6.8k likes · 550 reposts · 3.2k bookmarks · 47 replies (as of 2026-12-22) |
 
 ## Output
 

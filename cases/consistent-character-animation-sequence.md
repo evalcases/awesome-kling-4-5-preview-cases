@@ -9,7 +9,7 @@ An anime-style action sequence: an extreme close-up of a brown eye, a figure mov
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@The_3spy_Studio](https://x.com/The_3spy_Studio) |
-| Original post | 105k views · 3k likes · 234 reposts · 1.2k bookmarks · 97 replies (as of 2026-12-21) |
+| Original post | 105k views · 3k likes · 234 reposts · 1.2k bookmarks · 97 replies (as of 2026-12-22) |
 
 ## Output
 

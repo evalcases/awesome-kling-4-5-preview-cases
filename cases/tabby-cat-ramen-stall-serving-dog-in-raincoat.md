@@ -9,7 +9,7 @@ An animated short on a rainy night: a tabby cat runs a tiny ramen stall and serv
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@minchoi](https://x.com/minchoi) |
-| Original post | 27k views · 81 likes · 11 reposts · 36 bookmarks · 30 replies (as of 2026-12-21) |
+| Original post | 27k views · 83 likes · 11 reposts · 39 bookmarks · 30 replies (as of 2026-12-22) |
 
 ## Prompt
 
