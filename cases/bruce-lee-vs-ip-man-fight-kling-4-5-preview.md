@@ -9,7 +9,7 @@ An anime-style martial arts fight between Bruce Lee and Ip Man, brought to life 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 187k views · 7.8k likes · 1.4k reposts · 2.8k bookmarks · 92 replies (as of 2026-12-21) |
+| Original post | 192k views · 8.2k likes · 1.5k reposts · 2.9k bookmarks · 91 replies (as of 2026-12-22) |
 
 ## Output
 
