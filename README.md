@@ -135,8 +135,8 @@ The best real-world Kling 4.5 Preview outputs people posted, picked by [EvalCase
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/nezha-vs-wukong-animation-fight"><img src="assets/thumbs/nezha-vs-wukong-animation-fight.jpg" width="200" alt="Nezha vs Wukong 20-second animation fight"></a><br><a href="cases/nezha-vs-wukong-animation-fight.md">Nezha vs Wukong 20-second animation fight</a> · 👍 332</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vintage-disney-style-animation-kling"><img src="assets/thumbs/vintage-disney-style-animation-kling.jpg" width="200" alt="Vintage Disney-style black and white cartoon"></a><br><a href="cases/vintage-disney-style-animation-kling.md">Vintage Disney-style black and white cartoon</a> · 👍 324</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/usopp-vs-imu-one-piece-haki-fight"><img src="assets/thumbs/usopp-vs-imu-one-piece-haki-fight.jpg" width="200" alt="Usopp vs Imu One Piece Haki Fight"></a><br><a href="cases/usopp-vs-imu-one-piece-haki-fight.md">Usopp vs Imu One Piece Haki Fight</a> · 👍 322</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vintage-disney-style-animation-kling"><img src="assets/thumbs/vintage-disney-style-animation-kling.jpg" width="200" alt="Vintage Disney-style black and white cartoon"></a><br><a href="cases/vintage-disney-style-animation-kling.md">Vintage Disney-style black and white cartoon</a> · 👍 322</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/minato-vs-obito-naruto-fight-kling-4-5-preview"><img src="assets/thumbs/minato-vs-obito-naruto-fight-kling-4-5-preview.jpg" width="200" alt="Minato vs Obito Naruto Fight"></a><br><a href="cases/minato-vs-obito-naruto-fight-kling-4-5-preview.md">Minato vs Obito Naruto Fight</a> · 👍 281</td>
 </tr>
 <tr>
