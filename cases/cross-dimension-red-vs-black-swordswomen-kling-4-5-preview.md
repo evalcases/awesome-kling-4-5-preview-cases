@@ -9,7 +9,7 @@ A 50-second wuxia duel that moves from a live-action snowy forest through a mirr
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@TanLuAI](https://x.com/TanLuAI) |
-| Original post | 6.6k views · 80 likes · 11 reposts · 69 bookmarks · 8 replies (as of 2026-12-22) |
+| Original post | 6.9k views · 79 likes · 11 reposts · 70 bookmarks · 8 replies (as of 2026-12-23) |
 
 ## Prompt
 
