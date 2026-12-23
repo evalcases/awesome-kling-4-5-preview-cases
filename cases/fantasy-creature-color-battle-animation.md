@@ -9,7 +9,7 @@ An animated fantasy battle: a rider on a winged creature faces a stone giant ami
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@koldo2k](https://x.com/koldo2k) |
-| Original post | 23k views · 684 likes · 45 reposts · 292 bookmarks · 25 replies (as of 2026-12-22) |
+| Original post | 24k views · 685 likes · 45 reposts · 292 bookmarks · 25 replies (as of 2026-12-23) |
 
 ## Output
 

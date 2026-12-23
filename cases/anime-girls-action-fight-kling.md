@@ -9,7 +9,7 @@ An anime action video of two girls fighting, one in blue and one in red. Made wi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@a0mUYucgm3JTJp9](https://x.com/a0mUYucgm3JTJp9) |
-| Original post | 23k views · 930 likes · 95 reposts · 291 bookmarks · 21 replies (as of 2026-12-22) |
+| Original post | 24k views · 931 likes · 94 reposts · 292 bookmarks · 21 replies (as of 2026-12-23) |
 
 ## Output
 

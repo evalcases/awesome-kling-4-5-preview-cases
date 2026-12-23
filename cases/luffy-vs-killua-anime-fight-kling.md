@@ -9,7 +9,7 @@ An anime fight between Luffy and Killua credited to Kling 4.5 Preview, with punc
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@K1Motion1](https://x.com/K1Motion1) |
-| Original post | 19k views · 360 likes · 36 reposts · 140 bookmarks · 7 replies (as of 2026-12-22) |
+| Original post | 19k views · 364 likes · 36 reposts · 146 bookmarks · 7 replies (as of 2026-12-23) |
 
 ## Output
 
