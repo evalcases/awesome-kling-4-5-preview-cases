@@ -9,7 +9,7 @@ An explosive anime fight choreography showdown between Tsunade and Temari genera
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Juanpixel71988](https://x.com/Juanpixel71988) |
-| Original post | 58k views · 679 likes · 85 reposts · 270 bookmarks · 10 replies (as of 2026-12-22) |
+| Original post | 60k views · 695 likes · 88 reposts · 273 bookmarks · 11 replies (as of 2026-12-23) |
 
 ## Output
 

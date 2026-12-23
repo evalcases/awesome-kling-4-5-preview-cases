@@ -9,7 +9,7 @@ A continuous 45-second 2D cel-shaded Japanese theatrical anime aerial sword batt
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@zhouluobo](https://x.com/zhouluobo) |
-| Original post | 11k views · 54 likes · 5 reposts · 68 bookmarks · 6 replies (as of 2026-12-22) |
+| Original post | 11k views · 54 likes · 5 reposts · 69 bookmarks · 6 replies (as of 2026-12-23) |
 
 ## Prompt
 

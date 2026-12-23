@@ -9,7 +9,7 @@ A pure text-to-video anime action scene depicting a translucent optical-camoufla
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@studio_oneroom](https://x.com/studio_oneroom) |
-| Original post | 22k views · 364 likes · 37 reposts · 171 bookmarks · 9 replies (as of 2026-12-22) |
+| Original post | 22k views · 363 likes · 37 reposts · 171 bookmarks · 9 replies (as of 2026-12-23) |
 
 ## Output
 

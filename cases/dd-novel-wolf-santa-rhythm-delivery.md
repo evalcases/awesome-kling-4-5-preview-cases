@@ -9,7 +9,7 @@ A lively pop-tuned anime clip of a wolf Santa delivering gifts with snappy beat-
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@DD_novel](https://x.com/DD_novel) |
-| Original post | 5.6k views · 271 likes · 37 reposts · 79 bookmarks · 10 replies (as of 2026-12-22) |
+| Original post | 6k views · 283 likes · 38 reposts · 81 bookmarks · 11 replies (as of 2026-12-23) |
 
 ## Output
 

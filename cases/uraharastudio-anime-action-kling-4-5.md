@@ -9,7 +9,7 @@ An anime action sequence opening with a heroic warrior overlooking sunlit clouds
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 38k views · 1.2k likes · 88 reposts · 449 bookmarks · 3 replies (as of 2026-12-22) |
+| Original post | 41k views · 1.2k likes · 91 reposts · 479 bookmarks · 3 replies (as of 2026-12-23) |
 
 ## Output
 

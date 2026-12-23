@@ -9,7 +9,7 @@ A text-to-video anime mecha dogfight homage to Macross and the classic Itano Cir
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SSSS_CRYPTOMAN](https://x.com/SSSS_CRYPTOMAN) |
-| Original post | 989k views · 1.7k likes · 250 reposts · 771 bookmarks · 118 replies (as of 2026-12-22) |
+| Original post | 990k views · 1.7k likes · 250 reposts · 769 bookmarks · 118 replies (as of 2026-12-23) |
 
 ## Output
 

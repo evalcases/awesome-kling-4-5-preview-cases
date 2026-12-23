@@ -9,7 +9,7 @@ A 45-second black-and-white live-action Japanese school drama testing dialogue, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@boke_ai](https://x.com/boke_ai) |
-| Original post | 7.3k views · 79 likes · 5 reposts · 26 bookmarks · 2 replies (as of 2026-12-22) |
+| Original post | 7.3k views · 79 likes · 5 reposts · 26 bookmarks · 2 replies (as of 2026-12-23) |
 
 ## Output
 

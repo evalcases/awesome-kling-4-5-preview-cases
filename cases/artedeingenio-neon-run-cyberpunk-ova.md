@@ -9,7 +9,7 @@ A dystopian megacity cyberpunk action tribute to 1980s-90s Japanese sci-fi OVAs 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 4.1k views · 119 likes · 15 reposts · 35 bookmarks · 14 replies (as of 2026-12-22) |
+| Original post | 4.2k views · 119 likes · 15 reposts · 35 bookmarks · 14 replies (as of 2026-12-23) |
 
 ## Output
 
