@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime action clip of Saitama fighting a dark armored monster
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@saizarkzs](https://x.com/saizarkzs) |
-| Original post | 273k views · 8.7k likes · 936 reposts · 3.2k bookmarks · 120 replies (as of 2026-12-22) |
+| Original post | 273k views · 8.7k likes · 937 reposts · 3.2k bookmarks · 119 replies (as of 2026-12-23) |
 
 ## Output
 
