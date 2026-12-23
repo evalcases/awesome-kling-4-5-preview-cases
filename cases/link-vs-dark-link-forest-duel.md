@@ -9,7 +9,7 @@ A Kling 4.5 Preview animated duel between Link and Dark Link, trading sword stri
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@734](https://x.com/734) |
-| Original post | 1.4M views · 21k likes · 2.5k reposts · 7.3k bookmarks · 288 replies (as of 2026-12-22) |
+| Original post | 1.4M views · 21k likes · 2.5k reposts · 7.3k bookmarks · 288 replies (as of 2026-12-23) |
 
 ## Output
 

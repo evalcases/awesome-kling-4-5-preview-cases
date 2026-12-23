@@ -9,7 +9,7 @@ A 20-second animation fight between Nezha and Wukong, with fiery skies, a golden
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@FonBorri](https://x.com/FonBorri) |
-| Original post | 13k views · 332 likes · 21 reposts · 138 bookmarks · 7 replies (as of 2026-12-22) |
+| Original post | 13k views · 331 likes · 21 reposts · 139 bookmarks · 7 replies (as of 2026-12-23) |
 
 ## Output
 

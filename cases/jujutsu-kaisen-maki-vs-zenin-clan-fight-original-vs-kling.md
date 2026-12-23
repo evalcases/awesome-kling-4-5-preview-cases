@@ -9,7 +9,7 @@ Side-by-side video of the Maki vs Zen'in clan fight from Jujutsu Kaisen season 3
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ezjie2](https://x.com/Ezjie2) |
-| Original post | 521k views · 4.6k likes · 312 reposts · 2.5k bookmarks · 103 replies (as of 2026-12-22) |
+| Original post | 521k views · 4.6k likes · 312 reposts · 2.5k bookmarks · 103 replies (as of 2026-12-23) |
 
 ## Output
 
