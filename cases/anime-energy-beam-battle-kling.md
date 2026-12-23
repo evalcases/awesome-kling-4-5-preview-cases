@@ -9,7 +9,7 @@ An anime battle credited to Kling 4.5 Preview: a white-haired man in a suit face
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Poulk_wgman](https://x.com/Poulk_wgman) |
-| Original post | 64k views · 1.2k likes · 159 reposts · 517 bookmarks · 5 replies (as of 2026-12-22) |
+| Original post | 68k views · 1.3k likes · 176 reposts · 572 bookmarks · 5 replies (as of 2026-12-23) |
 
 ## Output
 

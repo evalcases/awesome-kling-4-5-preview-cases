@@ -9,7 +9,7 @@ A short Inazuma Eleven What If clip made with Kling 4.5 Preview, animating Dark 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@markevans_dark](https://x.com/markevans_dark) |
-| Original post | 111k views · 748 likes · 59 reposts · 329 bookmarks · 21 replies (as of 2026-12-22) |
+| Original post | 114k views · 801 likes · 67 reposts · 353 bookmarks · 22 replies (as of 2026-12-23) |
 
 ## Prompt
 

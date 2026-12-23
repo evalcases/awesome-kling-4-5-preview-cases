@@ -9,7 +9,7 @@ A Bleach-style anime fight with characters leaping through a blue sky, close-ups
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Maxsavinsarlaru](https://x.com/Maxsavinsarlaru) |
-| Original post | 39k views · 548 likes · 36 reposts · 227 bookmarks · 22 replies (as of 2026-12-22) |
+| Original post | 39k views · 554 likes · 38 reposts · 227 bookmarks · 22 replies (as of 2026-12-23) |
 
 ## Output
 
