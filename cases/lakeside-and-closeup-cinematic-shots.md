@@ -9,7 +9,7 @@ Cinematic shots: a red-haired woman with tentacle-like hair by a misty lake, a f
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@minchoi](https://x.com/minchoi) |
-| Original post | 15k views · 61 likes · 3 reposts · 30 bookmarks · 3 replies (as of 2026-12-23) |
+| Original post | 15k views · 61 likes · 3 reposts · 30 bookmarks · 3 replies (as of 2026-12-24) |
 
 ## Output
 

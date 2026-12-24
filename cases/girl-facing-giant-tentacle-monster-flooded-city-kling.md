@@ -9,7 +9,7 @@ A mysterious girl faces a giant tentacle monster in a flooded city, rendered in 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Poulk_wgman](https://x.com/Poulk_wgman) |
-| Original post | 4.1k views · 230 likes · 63 reposts · 106 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 4.2k views · 231 likes · 63 reposts · 107 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 
