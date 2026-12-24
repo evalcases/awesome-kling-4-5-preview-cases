@@ -9,7 +9,7 @@ An anime chase in which a rider on a red motorcycle speeds through a flooded tem
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 20k views · 621 likes · 104 reposts · 125 bookmarks · 23 replies (as of 2026-12-23) |
+| Original post | 20k views · 623 likes · 105 reposts · 125 bookmarks · 23 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 45-second hand-drawn style anime sword duel on a fortress rooftop in a storm, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 5k views · 64 likes · 10 reposts · 38 bookmarks · 7 replies (as of 2026-12-23) |
+| Original post | 5.1k views · 65 likes · 10 reposts · 38 bookmarks · 7 replies (as of 2026-12-24) |
 
 ## Prompt
 
