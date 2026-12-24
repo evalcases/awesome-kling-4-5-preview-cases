@@ -9,7 +9,7 @@ Sun Wukong's seventy-two transformations chase Erlang Shen in a single 45-second
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xiaomovps](https://x.com/xiaomovps) |
-| Original post | 15k views · 28 likes · 0 reposts · 4 bookmarks · 15 replies (as of 2026-12-23) |
+| Original post | 22k views · 28 likes · 0 reposts · 4 bookmarks · 15 replies (as of 2026-12-24) |
 
 ## Output
 
