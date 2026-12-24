@@ -9,7 +9,7 @@ An anime-style action clip depicting Gohan transforming into a new form, generat
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@NotRaizu](https://x.com/NotRaizu) |
-| Original post | 68k views · 1.1k likes · 108 reposts · 172 bookmarks · 33 replies (as of 2026-12-24) |
+| Original post | 93k views · 1.4k likes · 138 reposts · 214 bookmarks · 40 replies (as of 2026-12-24) |
 
 ## Output
 
