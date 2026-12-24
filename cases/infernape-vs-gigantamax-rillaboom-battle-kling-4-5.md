@@ -9,7 +9,7 @@ An anime-style Pokemon battle video in which Infernape fights Gigantamax Rillabo
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@hlinDust](https://x.com/hlinDust) |
-| Original post | 3.8k views · 88 likes · 14 reposts · 35 bookmarks · 0 replies (as of 2026-12-23) |
+| Original post | 35k views · 837 likes · 129 reposts · 288 bookmarks · 3 replies (as of 2026-12-24) |
 
 ## Output
 

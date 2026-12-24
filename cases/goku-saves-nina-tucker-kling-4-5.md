@@ -9,7 +9,7 @@ An anime scene in which Goku, glowing yellow, confronts a large red creature whi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Snipyyz](https://x.com/Snipyyz) |
-| Original post | 3.3k views · 172 likes · 23 reposts · 57 bookmarks · 3 replies (as of 2026-12-23) |
+| Original post | 5.6k views · 259 likes · 33 reposts · 94 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

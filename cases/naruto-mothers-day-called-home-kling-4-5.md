@@ -9,7 +9,7 @@ An anime short in Naruto style: children run home to play while young Naruto lon
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ArsKhafid](https://x.com/ArsKhafid) |
-| Original post | 41k views · 999 likes · 125 reposts · 291 bookmarks · 11 replies (as of 2026-12-23) |
+| Original post | 85k views · 2.1k likes · 259 reposts · 561 bookmarks · 24 replies (as of 2026-12-24) |
 
 ## Output
 
