@@ -9,7 +9,7 @@ An attempt to generate Solo Leveling Chapter 158 as anime with Kling 4.5 and Ast
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Maserbyto](https://x.com/Maserbyto) |
-| Original post | 12k views · 109 likes · 9 reposts · 51 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 12k views · 110 likes · 9 reposts · 51 bookmarks · 8 replies (as of 2026-12-24) |
 
 ## Output
 

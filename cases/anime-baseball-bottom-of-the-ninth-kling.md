@@ -9,7 +9,7 @@ An anime baseball game in the bottom of the ninth: a batter at the plate, a base
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@0xbisc](https://x.com/0xbisc) |
-| Original post | 99k views · 672 likes · 64 reposts · 285 bookmarks · 42 replies (as of 2026-12-23) |
+| Original post | 100k views · 672 likes · 64 reposts · 285 bookmarks · 42 replies (as of 2026-12-24) |
 
 ## Output
 
