@@ -9,7 +9,7 @@ The opening of the Yu Yu Hakusho tanuki and old man episode, which was not aired
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ryo_animanga](https://x.com/ryo_animanga) |
-| Original post | 7.1k views · 97 likes · 9 reposts · 16 bookmarks · 4 replies (as of 2026-12-23) |
+| Original post | 7.1k views · 97 likes · 9 reposts · 16 bookmarks · 4 replies (as of 2026-12-24) |
 
 ## Output
 
