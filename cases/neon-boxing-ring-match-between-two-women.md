@@ -9,7 +9,7 @@ Two women in red boxing gloves face off and trade punches in a ring lit by blue 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@girlsboxingart](https://x.com/girlsboxingart) |
-| Original post | 28k views · 496 likes · 36 reposts · 327 bookmarks · 2 replies (as of 2026-12-23) |
+| Original post | 28k views · 495 likes · 36 reposts · 327 bookmarks · 2 replies (as of 2026-12-24) |
 
 ## Output
 
