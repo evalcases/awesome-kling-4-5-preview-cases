@@ -9,7 +9,7 @@ A 78-second seamless loop made by Kling 4.5 Preview from three generations joine
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@studio_yebisu](https://x.com/studio_yebisu) |
-| Original post | 57k views · 599 likes · 76 reposts · 399 bookmarks · 16 replies (as of 2026-12-23) |
+| Original post | 57k views · 600 likes · 76 reposts · 400 bookmarks · 16 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A sci-fi battle on a dusty desert planet: armored soldiers advance past wrecked 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ojiji2025](https://x.com/ojiji2025) |
-| Original post | 203k views · 1.6k likes · 154 reposts · 536 bookmarks · 33 replies (as of 2026-12-23) |
+| Original post | 204k views · 1.6k likes · 156 reposts · 546 bookmarks · 33 replies (as of 2026-12-24) |
 
 ## Output
 
