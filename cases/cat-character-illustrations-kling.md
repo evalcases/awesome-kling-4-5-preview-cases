@@ -9,7 +9,7 @@ A hand-drawn illustration video of girls with cat ears, witch hats and bows, wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 67k views · 1.4k likes · 196 reposts · 397 bookmarks · 27 replies (as of 2026-12-24) |
+| Original post | 68k views · 1.4k likes · 196 reposts · 400 bookmarks · 27 replies (as of 2026-12-25) |
 
 ## Output
 

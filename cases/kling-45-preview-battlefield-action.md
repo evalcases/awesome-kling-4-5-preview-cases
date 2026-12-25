@@ -9,7 +9,7 @@ Two Kling 4.5 Preview early-look clips of large-scale battlefields, explosive VF
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ahmadupwork](https://x.com/Ahmadupwork) |
-| Original post | 35k views · 143 likes · 51 reposts · 20 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 35k views · 143 likes · 48 reposts · 20 bookmarks · 0 replies (as of 2026-12-25) |
 
 ## Output
 

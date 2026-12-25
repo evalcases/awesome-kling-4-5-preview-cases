@@ -9,7 +9,7 @@ An anime scene in which Sailor Neptune, Sailor Mercury, Sailor Uranus and Sailor
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@deuceala](https://x.com/deuceala) |
-| Original post | 10k views · 298 likes · 48 reposts · 102 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 89k views · 1.9k likes · 256 reposts · 706 bookmarks · 13 replies (as of 2026-12-25) |
 
 ## Output
 

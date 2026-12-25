@@ -9,7 +9,7 @@ A stacked comparison of anime fight scenes: Kling 4.5 Preview on top and HappyWa
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@1yoursashh](https://x.com/1yoursashh) |
-| Original post | 31k views · 158 likes · 30 reposts · 129 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 31k views · 155 likes · 29 reposts · 126 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

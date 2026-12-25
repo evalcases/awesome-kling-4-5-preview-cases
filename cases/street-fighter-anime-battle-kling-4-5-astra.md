@@ -9,7 +9,7 @@ A Street Fighter-inspired anime fight video featuring Chun-Li and Mai Shiranui g
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SoyKokii](https://x.com/SoyKokii) |
-| Original post | 72k views · 2.4k likes · 325 reposts · 941 bookmarks · 33 replies (as of 2026-12-24) |
+| Original post | 77k views · 2.5k likes · 331 reposts · 967 bookmarks · 33 replies (as of 2026-12-25) |
 
 ## Output
 
