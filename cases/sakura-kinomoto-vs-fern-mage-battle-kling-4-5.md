@@ -9,7 +9,7 @@ An anime magic battle between Sakura Kinomoto and Fern. Made with Kling 4.5 Prev
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@deuceala](https://x.com/deuceala) |
-| Original post | 261k views · 728 likes · 117 reposts · 326 bookmarks · 9 replies (as of 2026-12-24) |
+| Original post | 267k views · 749 likes · 118 reposts · 332 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 
