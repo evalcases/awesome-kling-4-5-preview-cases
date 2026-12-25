@@ -9,7 +9,7 @@ The third Inazuma Eleven What If short film, asking how Gōenji reacts when End�
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@markevans_dark](https://x.com/markevans_dark) |
-| Original post | 188k views · 1.6k likes · 111 reposts · 738 bookmarks · 25 replies (as of 2026-12-25) |
+| Original post | 313k views · 2.2k likes · 138 reposts · 1k bookmarks · 26 replies (as of 2026-12-25) |
 
 ## Output
 

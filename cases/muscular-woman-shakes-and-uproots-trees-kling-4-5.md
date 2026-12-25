@@ -9,7 +9,7 @@ A muscular woman shakes a tree to get her friend's ball down, then uproots anoth
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@muscular_gts](https://x.com/muscular_gts) |
-| Original post | 18k views · 509 likes · 31 reposts · 292 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 20k views · 544 likes · 35 reposts · 315 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 
