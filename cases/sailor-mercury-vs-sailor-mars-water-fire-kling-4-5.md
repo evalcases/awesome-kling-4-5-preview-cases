@@ -9,7 +9,7 @@ An anime battle between Sailor Mercury and Sailor Mars, water against fire, made
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@deuceala](https://x.com/deuceala) |
-| Original post | 24k views · 898 likes · 138 reposts · 333 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 24k views · 898 likes · 138 reposts · 333 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Output
 

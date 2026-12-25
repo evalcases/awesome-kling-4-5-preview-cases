@@ -9,7 +9,7 @@ An anime-style clip of a girl in a warmly lit room, with a glowing close-up of h
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@bigdolaaaa](https://x.com/bigdolaaaa) |
-| Original post | 3.9k views · 69 likes · 14 reposts · 1 bookmarks · 55 replies (as of 2026-12-24) |
+| Original post | 8.4k views · 93 likes · 20 reposts · 2 bookmarks · 65 replies (as of 2026-12-25) |
 
 ## Output
 

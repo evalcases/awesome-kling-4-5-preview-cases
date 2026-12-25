@@ -9,7 +9,7 @@ Episode 5 of an anime version of Dune, where the Emperor's fleet descends on Arr
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@anglina0514](https://x.com/anglina0514) |
-| Original post | 5.4k views · 100 likes · 16 reposts · 55 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 65k views · 1.1k likes · 100 reposts · 449 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Output
 

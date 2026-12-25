@@ -9,7 +9,7 @@ An AI animation of Wolverine with glowing eyes and extended claws, with a later 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 590k views · 11k likes · 958 reposts · 4.4k bookmarks · 131 replies (as of 2026-12-24) |
+| Original post | 590k views · 11k likes · 958 reposts · 4.4k bookmarks · 131 replies (as of 2026-12-25) |
 
 ## Output
 
