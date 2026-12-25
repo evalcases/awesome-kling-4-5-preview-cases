@@ -9,7 +9,7 @@ A dark-fantasy painterly mythological reimagining of Water Margin featuring a ta
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@op7418](https://x.com/op7418) |
-| Original post | 13k views · 34 likes · 2 reposts · 12 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 13k views · 34 likes · 2 reposts · 12 bookmarks · 16 replies (as of 2026-12-25) |
 
 ## Output
 
