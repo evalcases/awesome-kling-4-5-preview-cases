@@ -9,7 +9,7 @@ A dark, cinematic fight sequence lit by red energy: fighters clash with red ligh
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Influencer_786](https://x.com/Influencer_786) |
-| Original post | 23k views · 113 likes · 35 reposts · 34 bookmarks · 38 replies (as of 2026-12-24) |
+| Original post | 23k views · 113 likes · 35 reposts · 34 bookmarks · 38 replies (as of 2026-12-25) |
 
 ## Output
 

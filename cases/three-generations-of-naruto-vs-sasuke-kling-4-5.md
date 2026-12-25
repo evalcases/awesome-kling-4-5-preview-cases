@@ -9,7 +9,7 @@ An anime scene with three generations of Naruto and Sasuke, where young Naruto a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ArsKhafid](https://x.com/ArsKhafid) |
-| Original post | 19k views · 820 likes · 123 reposts · 332 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 49k views · 2.1k likes · 276 reposts · 844 bookmarks · 17 replies (as of 2026-12-25) |
 
 ## Output
 

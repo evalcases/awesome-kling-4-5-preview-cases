@@ -9,7 +9,7 @@ Part 1 of an anime crossover where Goku arrives to save Kaneki from Jason, made 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ZerrenX](https://x.com/ZerrenX) |
-| Original post | 13k views · 715 likes · 73 reposts · 202 bookmarks · 7 replies (as of 2026-12-24) |
+| Original post | 39k views · 1.6k likes · 162 reposts · 444 bookmarks · 13 replies (as of 2026-12-25) |
 
 ## Output
 

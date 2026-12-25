@@ -9,7 +9,7 @@ An anime-style clip of Saitama swinging and throwing a giant hammer, made with K
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 508k views · 4.6k likes · 213 reposts · 977 bookmarks · 69 replies (as of 2026-12-24) |
+| Original post | 2.2M views · 11k likes · 492 reposts · 2.5k bookmarks · 143 replies (as of 2026-12-25) |
 
 ## Output
 

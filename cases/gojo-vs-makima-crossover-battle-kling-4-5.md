@@ -9,7 +9,7 @@ An anime crossover battle between Gojo and Makima, made with Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xIrissy](https://x.com/xIrissy) |
-| Original post | 80k views · 2.8k likes · 262 reposts · 1.2k bookmarks · 34 replies (as of 2026-12-24) |
+| Original post | 359k views · 7.1k likes · 638 reposts · 3.1k bookmarks · 95 replies (as of 2026-12-25) |
 
 ## Output
 

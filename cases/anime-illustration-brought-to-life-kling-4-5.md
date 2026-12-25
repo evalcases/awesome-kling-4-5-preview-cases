@@ -9,7 +9,7 @@ An anime illustration of a red-haired character in a Christmas outfit brought to
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Trists_AI](https://x.com/Trists_AI) |
-| Original post | 4.6k views · 812 likes · 46 reposts · 276 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 8.8k views · 1.5k likes · 76 reposts · 519 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 
