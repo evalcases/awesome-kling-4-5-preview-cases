@@ -9,7 +9,7 @@ An anime scene made with Kling 4.5 Preview that the author calls a perfect endin
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 323k views · 7.9k likes · 894 reposts · 2.7k bookmarks · 32 replies (as of 2026-12-25) |
+| Original post | 335k views · 8.3k likes · 936 reposts · 2.8k bookmarks · 32 replies (as of 2026-12-25) |
 
 ## Output
 
