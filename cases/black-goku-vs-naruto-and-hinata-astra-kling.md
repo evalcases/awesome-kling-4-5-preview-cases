@@ -9,7 +9,7 @@ An anime fight video in which Black Goku destroys Naruto and Hinata, made with C
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@NeePh_](https://x.com/NeePh_) |
-| Original post | 31k views · 813 likes · 63 reposts · 291 bookmarks · 19 replies (as of 2026-12-24) |
+| Original post | 32k views · 839 likes · 65 reposts · 304 bookmarks · 19 replies (as of 2026-12-25) |
 
 ## Output
 
