@@ -9,7 +9,7 @@ A fight video between Android 18 from Dragon Ball Super and Genos from One Punch
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 357k views · 8.1k likes · 621 reposts · 2.6k bookmarks · 90 replies (as of 2026-12-24) |
+| Original post | 387k views · 8.7k likes · 673 reposts · 2.8k bookmarks · 91 replies (as of 2026-12-25) |
 
 ## Output
 

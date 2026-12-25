@@ -9,7 +9,7 @@ A fight between Alucard and Trevor Belmont with whip and sword in a red-lit goth
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 4.4k views · 141 likes · 26 reposts · 45 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 4.5k views · 141 likes · 26 reposts · 45 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

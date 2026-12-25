@@ -9,7 +9,7 @@ A Gundam fight between Destiny Gundam piloted by Heine Westenfluss and Sazabi, m
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@flow_state_ai](https://x.com/flow_state_ai) |
-| Original post | 34k views · 310 likes · 40 reposts · 116 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 52k views · 494 likes · 58 reposts · 181 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 

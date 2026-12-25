@@ -9,7 +9,7 @@ Five Kling 4.5 Preview clips: a boxing match seen from above, two people talking
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AngryTomtweets](https://x.com/AngryTomtweets) |
-| Original post | 13k views · 42 likes · 7 reposts · 18 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 13k views · 42 likes · 6 reposts · 18 bookmarks · 5 replies (as of 2026-12-25) |
 
 ## Output
 

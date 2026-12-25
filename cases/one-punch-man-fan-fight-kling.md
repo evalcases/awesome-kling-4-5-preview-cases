@@ -9,7 +9,7 @@ A fan-made One Punch Man battle exploring impact, motion and destruction, made w
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@crea_dei](https://x.com/crea_dei) |
-| Original post | 40k views · 1.8k likes · 217 reposts · 714 bookmarks · 36 replies (as of 2026-12-24) |
+| Original post | 40k views · 1.8k likes · 217 reposts · 710 bookmarks · 36 replies (as of 2026-12-25) |
 
 ## Output
 
