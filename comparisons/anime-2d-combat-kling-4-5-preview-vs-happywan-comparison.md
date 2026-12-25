@@ -9,7 +9,7 @@ A 45-second stacked comparison of 2D anime combat among ruined stone pillars: Kl
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ashafind](https://x.com/Ashafind) |
-| Original post | 54k views · 76 likes · 8 reposts · 7 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 54k views · 77 likes · 8 reposts · 7 bookmarks · 16 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

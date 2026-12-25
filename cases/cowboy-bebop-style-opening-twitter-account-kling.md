@@ -9,7 +9,7 @@ A Cowboy Bebop-style animated opening about the author's Twitter account, with a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@XMihura](https://x.com/XMihura) |
-| Original post | 35k views · 612 likes · 11 reposts · 184 bookmarks · 33 replies (as of 2026-12-24) |
+| Original post | 35k views · 612 likes · 11 reposts · 184 bookmarks · 33 replies (as of 2026-12-25) |
 
 ## Output
 
