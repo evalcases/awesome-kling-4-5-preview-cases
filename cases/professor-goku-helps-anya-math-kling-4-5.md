@@ -9,7 +9,7 @@ An anime classroom scene in which Professor Goku tries to save Anya from failing
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 81k views · 3.6k likes · 328 reposts · 841 bookmarks · 41 replies (as of 2026-12-24) |
+| Original post | 93k views · 3.8k likes · 349 reposts · 885 bookmarks · 44 replies (as of 2026-12-25) |
 
 ## Output
 
