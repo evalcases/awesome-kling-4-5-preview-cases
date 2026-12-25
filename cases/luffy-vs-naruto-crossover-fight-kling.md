@@ -9,7 +9,7 @@ An anime crossover fight between Luffy and Naruto made with Kling 4.5 Preview. T
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@404UNKNWN_](https://x.com/404UNKNWN_) |
-| Original post | 808k views · 7.2k likes · 587 reposts · 2.7k bookmarks · 66 replies (as of 2026-12-24) |
+| Original post | 810k views · 7.2k likes · 587 reposts · 2.7k bookmarks · 66 replies (as of 2026-12-25) |
 
 ## Output
 
