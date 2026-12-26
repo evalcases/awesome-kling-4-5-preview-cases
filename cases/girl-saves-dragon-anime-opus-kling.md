@@ -9,7 +9,7 @@ An almost three-minute anime about a girl who risks everything to save a dragon,
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 95k views · 618 likes · 191 reposts · 236 bookmarks · 10 replies (as of 2026-12-26) |
+| Original post | 106k views · 625 likes · 192 reposts · 235 bookmarks · 12 replies (as of 2026-12-26) |
 
 ## Prompt
 

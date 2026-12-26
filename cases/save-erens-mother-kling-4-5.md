@@ -9,7 +9,7 @@ An anime scene imagining someone arriving just in time to save Eren's mother, wi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@trunghieu151097](https://x.com/trunghieu151097) |
-| Original post | 133k views · 1.6k likes · 159 reposts · 617 bookmarks · 18 replies (as of 2026-12-26) |
+| Original post | 148k views · 1.9k likes · 173 reposts · 688 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Output
 
