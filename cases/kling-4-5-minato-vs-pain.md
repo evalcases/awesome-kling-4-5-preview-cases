@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime fight clip shows Minato Namikaze facing Pain.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticAnnabe](https://x.com/SarcasticAnnabe) |
-| Original post | 10k views · 429 likes · 73 reposts · 243 bookmarks · 15 replies (as of 2026-12-25) |
+| Original post | 12k views · 462 likes · 75 reposts · 255 bookmarks · 15 replies (as of 2026-12-26) |
 
 ## Output
 
