@@ -9,7 +9,7 @@ An anime-style animation for One Piece chapter 1202: a snowy island village by t
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 614k views · 2.2k likes · 156 reposts · 912 bookmarks · 36 replies (as of 2026-12-25) |
+| Original post | 614k views · 2.2k likes · 156 reposts · 905 bookmarks · 36 replies (as of 2026-12-26) |
 
 ## Output
 
