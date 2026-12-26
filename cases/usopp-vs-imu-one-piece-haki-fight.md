@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime battle in which Usopp faces Imu, with Haki effects, en
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@FotachuARGUY](https://x.com/FotachuARGUY) |
-| Original post | 27k views · 323 likes · 43 reposts · 126 bookmarks · 13 replies (as of 2026-12-25) |
+| Original post | 27k views · 323 likes · 43 reposts · 125 bookmarks · 13 replies (as of 2026-12-26) |
 
 ## Output
 
