@@ -9,7 +9,7 @@ An anime fight between Minato the Yellow Flash and Pain.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@jdjdbveid](https://x.com/jdjdbveid) |
-| Original post | 5.8k views · 64 likes · 9 reposts · 33 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 5.8k views · 64 likes · 9 reposts · 33 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Output
 

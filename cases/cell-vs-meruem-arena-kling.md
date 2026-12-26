@@ -9,7 +9,7 @@ An overhead arena shot sets up a Cell versus Ant King Meruem matchup.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 242k views · 2.3k likes · 128 reposts · 785 bookmarks · 12 replies (as of 2026-12-25) |
+| Original post | 415k views · 4.9k likes · 277 reposts · 1.6k bookmarks · 36 replies (as of 2026-12-26) |
 
 ## Output
 
