@@ -9,7 +9,7 @@ A two-minute video imagining paradise from the Quran and hadith, directed with C
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@mqasem](https://x.com/mqasem) |
-| Original post | 1.1M views · 3.9k likes · 526 reposts · 3.6k bookmarks · 517 replies (as of 2026-12-25) |
+| Original post | 1.2M views · 4.1k likes · 554 reposts · 3.8k bookmarks · 536 replies (as of 2026-12-26) |
 
 ## Output
 
