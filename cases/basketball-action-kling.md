@@ -9,7 +9,7 @@ Basketball action clips, including a player shooting and a dunk. Made with Kling
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@404UNKNWN_](https://x.com/404UNKNWN_) |
-| Original post | 9k views · 208 likes · 26 reposts · 64 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 9k views · 208 likes · 26 reposts · 64 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Output
 
