@@ -9,7 +9,7 @@ An anime fight in which Jesus faces the Devil's entire army and a fire wave. The
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@VukRosic99](https://x.com/VukRosic99) |
-| Original post | 105k views · 1.2k likes · 153 reposts · 238 bookmarks · 18 replies (as of 2026-12-25) |
+| Original post | 122k views · 1.2k likes · 155 reposts · 240 bookmarks · 19 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A vertical romantic sports comedy in which a couple compete at sit-ups and the w
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@SerJArt7trp](https://x.com/SerJArt7trp) |
-| Original post | 91k views · 75 likes · 5 reposts · 39 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 102k views · 93 likes · 6 reposts · 50 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Prompt
 

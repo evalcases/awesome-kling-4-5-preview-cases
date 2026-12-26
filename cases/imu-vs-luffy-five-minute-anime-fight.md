@@ -9,7 +9,7 @@ Five minutes of One Piece animation of Imu vs Luffy based on chapter 1179, made 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DawnPiece_](https://x.com/DawnPiece_) |
-| Original post | 102k views · 448 likes · 37 reposts · 186 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 102k views · 448 likes · 37 reposts · 185 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 

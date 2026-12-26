@@ -9,7 +9,7 @@ A viral anime-style bank heist action sequence generated with Kling 4.5 on Higgs
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 2.8M views · 18k likes · 1.5k reposts · 8.2k bookmarks · 135 replies (as of 2026-12-25) |
+| Original post | 2.8M views · 18k likes · 1.5k reposts · 8.2k bookmarks · 135 replies (as of 2026-12-26) |
 
 ## Output
 

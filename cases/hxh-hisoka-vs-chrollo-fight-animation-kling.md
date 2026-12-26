@@ -9,7 +9,7 @@ An anime fight animation of the opening of Hisoka vs Chrollo from Hunter x Hunte
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@neon_rbx](https://x.com/neon_rbx) |
-| Original post | 642k views · 3.1k likes · 228 reposts · 1.8k bookmarks · 76 replies (as of 2026-12-25) |
+| Original post | 644k views · 3.1k likes · 229 reposts · 1.8k bookmarks · 76 replies (as of 2026-12-26) |
 
 ## Output
 

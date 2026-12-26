@@ -9,7 +9,7 @@ A 45-second live-action Japanese street conversation clip showcasing natural pac
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@seisei_ai_1st](https://x.com/seisei_ai_1st) |
-| Original post | 33k views · 184 likes · 16 reposts · 92 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 33k views · 184 likes · 16 reposts · 92 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 
