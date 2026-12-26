@@ -9,7 +9,7 @@ An anime fight from Jujutsu Kaisen season 3, Maki vs Naoya: a figure runs throug
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Ezjie2](https://x.com/Ezjie2) |
-| Original post | 284k views · 2.2k likes · 173 reposts · 1k bookmarks · 56 replies (as of 2026-12-25) |
+| Original post | 284k views · 2.2k likes · 174 reposts · 1k bookmarks · 56 replies (as of 2026-12-26) |
 
 ## Output
 

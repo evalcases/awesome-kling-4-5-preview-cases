@@ -9,7 +9,7 @@ A martial arts fight video titled BREAKPOINT, combining Jeet Kune Do, Dutch kick
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@aanggaamc](https://x.com/aanggaamc) |
-| Original post | 107k views · 2.2k likes · 340 reposts · 989 bookmarks · 70 replies (as of 2026-12-25) |
+| Original post | 328k views · 2.5k likes · 391 reposts · 1.1k bookmarks · 82 replies (as of 2026-12-26) |
 
 ## Output
 

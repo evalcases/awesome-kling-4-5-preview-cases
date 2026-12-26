@@ -9,7 +9,7 @@ An anime crossover fight scene pitting Gojo Satoru against Sasuke Uchiha, genera
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sofey_AI](https://x.com/Sofey_AI) |
-| Original post | 186k views · 3.2k likes · 233 reposts · 1.1k bookmarks · 51 replies (as of 2026-12-25) |
+| Original post | 196k views · 3.3k likes · 239 reposts · 1.1k bookmarks · 51 replies (as of 2026-12-26) |
 
 ## Output
 
