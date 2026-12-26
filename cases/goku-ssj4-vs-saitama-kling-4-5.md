@@ -9,7 +9,7 @@ An anime-style fight video between Goku in Super Saiyan 4 form and Saitama, with
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 270k views · 3.8k likes · 287 reposts · 1.2k bookmarks · 53 replies (as of 2026-12-25) |
+| Original post | 293k views · 3.9k likes · 293 reposts · 1.2k bookmarks · 55 replies (as of 2026-12-26) |
 
 ## Output
 

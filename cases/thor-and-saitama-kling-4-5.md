@@ -9,7 +9,7 @@ An anime scene of a bald hero lifting a giant engraved hammer while another figu
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@divahere_ngl](https://x.com/divahere_ngl) |
-| Original post | 47k views · 450 likes · 27 reposts · 54 bookmarks · 8 replies (as of 2026-12-25) |
+| Original post | 49k views · 460 likes · 27 reposts · 57 bookmarks · 8 replies (as of 2026-12-26) |
 
 ## Output
 

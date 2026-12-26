@@ -9,7 +9,7 @@ An illustrated snowy scene of a little Santa carrying a gift sack, with a small 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 64k views · 4.1k likes · 583 reposts · 745 bookmarks · 48 replies (as of 2026-12-25) |
+| Original post | 87k views · 5.4k likes · 776 reposts · 1k bookmarks · 61 replies (as of 2026-12-26) |
 
 ## Output
 
