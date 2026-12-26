@@ -9,7 +9,7 @@
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Xydespair](https://x.com/Xydespair) |
-| Original post | 269k views · 5k likes · 841 reposts · 1.4k bookmarks · 80 replies (as of 2026-12-25) |
+| Original post | 298k views · 5.5k likes · 896 reposts · 1.5k bookmarks · 87 replies (as of 2026-12-26) |
 
 ## Output
 
