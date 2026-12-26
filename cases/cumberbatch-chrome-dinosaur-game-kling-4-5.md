@@ -9,7 +9,7 @@ A clip that puts Benedict Cumberbatch into the Chrome dinosaur game, made with K
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@lucataco](https://x.com/lucataco) |
-| Original post | 14k views · 122 likes · 6 reposts · 28 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 16k views · 126 likes · 6 reposts · 30 bookmarks · 4 replies (as of 2026-12-26) |
 
 ## Output
 

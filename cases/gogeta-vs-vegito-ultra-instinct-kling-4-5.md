@@ -9,7 +9,7 @@ A Dragon Ball fight between Gogeta Ultra Instinct and Vegito Ultra Instinct, mad
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 11k views · 132 likes · 17 reposts · 51 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 12k views · 149 likes · 20 reposts · 57 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 

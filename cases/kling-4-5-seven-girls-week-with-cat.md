@@ -9,7 +9,7 @@ A Kling 4.5 Preview illustrated music video of seven girls singing about a week 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 11k views · 493 likes · 78 reposts · 74 bookmarks · 16 replies (as of 2026-12-25) |
+| Original post | 15k views · 588 likes · 93 reposts · 95 bookmarks · 18 replies (as of 2026-12-26) |
 
 ## Output
 
