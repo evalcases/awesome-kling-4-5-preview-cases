@@ -9,7 +9,7 @@ An oil-paint style clip of a teal-haired schoolgirl standing on station steps, m
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 31k views · 971 likes · 97 reposts · 246 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 33k views · 1k likes · 98 reposts · 254 bookmarks · 9 replies (as of 2026-12-26) |
 
 ## Output
 
