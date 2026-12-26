@@ -10,7 +10,7 @@ A 45-second anime face-off between Gojo and Dio with The World in a rainy city s
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Tags | One-shot |
 | Author | [@baktgerey](https://x.com/baktgerey) |
-| Original post | 309k views · 2.2k likes · 190 reposts · 923 bookmarks · 38 replies (as of 2026-12-25) |
+| Original post | 310k views · 2.2k likes · 192 reposts · 920 bookmarks · 39 replies (as of 2026-12-26) |
 
 ## Output
 
