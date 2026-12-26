@@ -9,7 +9,7 @@ A Naruto fan animation of Jiraiya, Tsunade and Orochimaru facing Hanzō of the S
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@dolceaidev](https://x.com/dolceaidev) |
-| Original post | 65k views · 2.1k likes · 281 reposts · 765 bookmarks · 12 replies (as of 2026-12-25) |
+| Original post | 68k views · 2.2k likes · 290 reposts · 793 bookmarks · 12 replies (as of 2026-12-26) |
 
 ## Output
 

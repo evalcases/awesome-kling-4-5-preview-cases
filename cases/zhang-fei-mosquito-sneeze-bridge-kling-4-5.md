@@ -9,7 +9,7 @@ A 45-second cel-style animation comedy in 14 shots: Zhang Fei holds the bridge a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@xiaomovps](https://x.com/xiaomovps) |
-| Original post | 24k views · 14 likes · 1 reposts · 2 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 25k views · 14 likes · 1 reposts · 2 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Prompt
 
