@@ -9,7 +9,7 @@ A rhythm-synced anime dance clip where Kling 4.5 Preview follows second-by-secon
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 1.3M views · 3.4k likes · 348 reposts · 1.7k bookmarks · 56 replies (as of 2026-12-26) |
+| Original post | 1.3M views · 3.5k likes · 351 reposts · 1.8k bookmarks · 59 replies (as of 2026-12-27) |
 
 ## Output
 

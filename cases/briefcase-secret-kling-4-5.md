@@ -9,7 +9,7 @@ A cinematic scene of three people around a secret, created with Kling 4.5.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@iam_mian7](https://x.com/iam_mian7) |
-| Original post | 19k views · 376 likes · 9 reposts · 24 bookmarks · 34 replies (as of 2026-12-26) |
+| Original post | 28k views · 393 likes · 9 reposts · 24 bookmarks · 41 replies (as of 2026-12-27) |
 
 ## Output
 

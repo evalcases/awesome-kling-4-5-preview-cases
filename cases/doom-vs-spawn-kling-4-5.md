@@ -9,7 +9,7 @@ A fight between Doom and Spawn, made with Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 28k views · 941 likes · 141 reposts · 296 bookmarks · 15 replies (as of 2026-12-26) |
+| Original post | 29k views · 973 likes · 146 reposts · 313 bookmarks · 15 replies (as of 2026-12-27) |
 
 ## Output
 

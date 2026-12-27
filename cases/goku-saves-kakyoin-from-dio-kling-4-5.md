@@ -9,7 +9,7 @@ A fan clip in which Goku arrives in time to save Kakyoin from Dio. The author sa
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@gezzton](https://x.com/gezzton) |
-| Original post | 165k views · 4.3k likes · 486 reposts · 1.3k bookmarks · 71 replies (as of 2026-12-26) |
+| Original post | 169k views · 4.5k likes · 502 reposts · 1.4k bookmarks · 73 replies (as of 2026-12-27) |
 
 ## Output
 

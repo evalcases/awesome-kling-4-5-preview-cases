@@ -9,7 +9,7 @@ An anime episode in which Satan raises a storm around a small boat while Jesus s
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Xydespair](https://x.com/Xydespair) |
-| Original post | 71k views · 701 likes · 95 reposts · 158 bookmarks · 17 replies (as of 2026-12-26) |
+| Original post | 96k views · 850 likes · 119 reposts · 209 bookmarks · 22 replies (as of 2026-12-27) |
 
 ## Output
 
