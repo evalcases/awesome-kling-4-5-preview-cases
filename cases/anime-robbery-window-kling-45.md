@@ -9,7 +9,7 @@ An anime shot looking through a tilted window at figures outside, made with Klin
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@AiwithNomi](https://x.com/AiwithNomi) |
-| Original post | 11k views · 80 likes · 10 reposts · 17 bookmarks · 8 replies (as of 2026-12-26) |
+| Original post | 11k views · 80 likes · 10 reposts · 17 bookmarks · 8 replies (as of 2026-12-27) |
 
 ## Output
 
