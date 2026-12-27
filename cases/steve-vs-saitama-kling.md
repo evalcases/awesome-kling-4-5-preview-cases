@@ -9,7 +9,7 @@ Saitama in a yellow suit stands beside a blocky Minecraft Steve in a grassy fiel
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sofey_AI](https://x.com/Sofey_AI) |
-| Original post | 172k views · 1.5k likes · 128 reposts · 499 bookmarks · 26 replies (as of 2026-12-26) |
+| Original post | 179k views · 1.6k likes · 133 reposts · 519 bookmarks · 26 replies (as of 2026-12-27) |
 
 ## Output
 
