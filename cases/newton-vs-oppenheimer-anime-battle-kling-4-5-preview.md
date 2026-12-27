@@ -9,7 +9,7 @@ An anime-style battle video made with Kling 4.5 preview, titled "newton vs oppen
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@EHuanglu](https://x.com/EHuanglu) |
-| Original post | 139k views · 5.3k likes · 486 reposts · 2.1k bookmarks · 22 replies (as of 2026-12-26) |
+| Original post | 140k views · 5.3k likes · 488 reposts · 2.1k bookmarks · 22 replies (as of 2026-12-27) |
 
 ## Output
 
