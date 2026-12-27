@@ -9,7 +9,7 @@ A 2-minute-42-second fantasy anime short about a girl risking her life to save a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@kaizo_xyz](https://x.com/kaizo_xyz) |
-| Original post | 15k views · 43 likes · 6 reposts · 16 bookmarks · 11 replies (as of 2026-12-26) |
+| Original post | 15k views · 42 likes · 6 reposts · 16 bookmarks · 11 replies (as of 2026-12-27) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 19-second whimsical stop-motion 3D cartoon animation of a cat, a chef mouse, a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 12k views · 197 likes · 28 reposts · 23 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 13k views · 199 likes · 28 reposts · 23 bookmarks · 6 replies (as of 2026-12-27) |
 
 ## Output
 
