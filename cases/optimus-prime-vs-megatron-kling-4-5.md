@@ -9,7 +9,7 @@ A Transformers fight between Optimus Prime and Megatron, made with Kling 4.5.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 33k views · 741 likes · 100 reposts · 363 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 34k views · 753 likes · 103 reposts · 370 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Output
 
