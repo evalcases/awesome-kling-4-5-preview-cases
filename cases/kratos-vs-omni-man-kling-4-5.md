@@ -9,7 +9,7 @@ A fight between Kratos and Omni-Man, made with Kling 4.5.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 11k views · 218 likes · 37 reposts · 81 bookmarks · 6 replies (as of 2026-12-26) |
+| Original post | 11k views · 222 likes · 37 reposts · 82 bookmarks · 6 replies (as of 2026-12-27) |
 
 ## Output
 

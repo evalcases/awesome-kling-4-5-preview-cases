@@ -9,7 +9,7 @@ A fan animation in which Jogo and Mahito enter the Baki world and meet Yujiro Ha
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 55k views · 475 likes · 51 reposts · 183 bookmarks · 11 replies (as of 2026-12-26) |
+| Original post | 65k views · 598 likes · 60 reposts · 226 bookmarks · 12 replies (as of 2026-12-27) |
 
 ## Output
 
