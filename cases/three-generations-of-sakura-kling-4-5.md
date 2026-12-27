@@ -9,7 +9,7 @@ An anime scene where three generations of Sakura appear together, made with Klin
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@trunghieu151097](https://x.com/trunghieu151097) |
-| Original post | 1.2M views · 25k likes · 2.6k reposts · 7.9k bookmarks · 119 replies (as of 2026-12-26) |
+| Original post | 1.2M views · 25k likes · 2.7k reposts · 8.1k bookmarks · 121 replies (as of 2026-12-27) |
 
 ## Output
 
