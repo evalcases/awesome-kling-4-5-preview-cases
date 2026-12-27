@@ -9,7 +9,7 @@ Ryu from Street Fighter faces Jin Kazama from Tekken in a ruined arena, made wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 33k views · 1k likes · 188 reposts · 388 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 35k views · 1.1k likes · 203 reposts · 411 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Output
 
