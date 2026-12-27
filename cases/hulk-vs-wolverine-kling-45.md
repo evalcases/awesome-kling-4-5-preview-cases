@@ -9,7 +9,7 @@ A close-up animated faceoff titled Hulk vs. Wolverine, made with Kling 4.5 Previ
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 14k views · 608 likes · 104 reposts · 222 bookmarks · 8 replies (as of 2026-12-26) |
+| Original post | 15k views · 637 likes · 109 reposts · 235 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Output
 

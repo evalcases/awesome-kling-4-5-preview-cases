@@ -9,7 +9,7 @@ A dark fan animation based on My Hero Academia fanart, with a grinning hooded fi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 31k views · 495 likes · 38 reposts · 338 bookmarks · 3 replies (as of 2026-12-26) |
+| Original post | 36k views · 584 likes · 45 reposts · 387 bookmarks · 5 replies (as of 2026-12-27) |
 
 ## Output
 
