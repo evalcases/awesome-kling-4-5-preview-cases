@@ -9,7 +9,7 @@ A three-minute animated fight scene between Sun Wukong and Erlang Shen, made wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@vikktorrrre](https://x.com/vikktorrrre) |
-| Original post | 15k views · 508 likes · 48 reposts · 160 bookmarks · 47 replies (as of 2026-12-26) |
+| Original post | 16k views · 511 likes · 48 reposts · 162 bookmarks · 47 replies (as of 2026-12-27) |
 
 ## Output
 

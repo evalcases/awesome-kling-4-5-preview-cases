@@ -9,7 +9,7 @@ Anime action video of a storm god facing a flame warrior, generated with Kling 4
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@itsshara_ai](https://x.com/itsshara_ai) |
-| Original post | 75k views · 754 likes · 100 reposts · 842 bookmarks · 47 replies (as of 2026-12-26) |
+| Original post | 77k views · 762 likes · 100 reposts · 849 bookmarks · 47 replies (as of 2026-12-27) |
 
 ## Output
 

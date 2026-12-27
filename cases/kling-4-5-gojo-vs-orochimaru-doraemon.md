@@ -9,7 +9,7 @@ Anime crossover of Gojo and Orochimaru imagined inside a Doraemon episode, made 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xEmiliayy](https://x.com/xEmiliayy) |
-| Original post | 60k views · 698 likes · 104 reposts · 275 bookmarks · 7 replies (as of 2026-12-26) |
+| Original post | 65k views · 721 likes · 106 reposts · 281 bookmarks · 7 replies (as of 2026-12-27) |
 
 ## Output
 

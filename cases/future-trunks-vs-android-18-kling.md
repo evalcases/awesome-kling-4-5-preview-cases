@@ -9,7 +9,7 @@ An anime fight clip in which Future Trunks unleashes his full power against Andr
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xEmiliayy](https://x.com/xEmiliayy) |
-| Original post | 70k views · 1.8k likes · 216 reposts · 677 bookmarks · 32 replies (as of 2026-12-26) |
+| Original post | 75k views · 1.9k likes · 222 reposts · 698 bookmarks · 32 replies (as of 2026-12-27) |
 
 ## Output
 

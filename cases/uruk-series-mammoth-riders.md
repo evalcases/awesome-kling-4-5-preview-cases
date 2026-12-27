@@ -9,7 +9,7 @@ Opening of a fantasy series showing riders crossing a snowy mountain pass on hug
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@HeraThorse93668](https://x.com/HeraThorse93668) |
-| Original post | 263k views · 2.3k likes · 158 reposts · 796 bookmarks · 32 replies (as of 2026-12-26) |
+| Original post | 264k views · 2.3k likes · 157 reposts · 797 bookmarks · 32 replies (as of 2026-12-27) |
 
 ## Output
 

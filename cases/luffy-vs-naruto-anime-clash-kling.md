@@ -9,7 +9,7 @@ An anime fight clip in which Luffy and Naruto collide, with Naruto driving a blu
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@robotadviser1](https://x.com/robotadviser1) |
-| Original post | 25k views · 59 likes · 6 reposts · 27 bookmarks · 1 replies (as of 2026-12-26) |
+| Original post | 25k views · 59 likes · 6 reposts · 27 bookmarks · 1 replies (as of 2026-12-27) |
 
 ## Output
 
