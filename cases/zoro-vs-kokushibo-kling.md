@@ -9,7 +9,7 @@ An anime fight scene places Roronoa Zoro with three swords opposite Kokushibo in
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 11k views · 429 likes · 114 reposts · 218 bookmarks · 9 replies (as of 2026-12-27) |
+| Original post | 13k views · 457 likes · 115 reposts · 225 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Output
 

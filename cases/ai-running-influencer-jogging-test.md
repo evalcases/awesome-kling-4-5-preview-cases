@@ -9,7 +9,7 @@ A vertical video of an AI running influencer: a woman in black sportswear stretc
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@simonecanciello](https://x.com/simonecanciello) |
-| Original post | 12k views · 162 likes · 9 reposts · 190 bookmarks · 16 replies (as of 2026-12-27) |
+| Original post | 12k views · 164 likes · 9 reposts · 189 bookmarks · 17 replies (as of 2026-12-27) |
 
 ## Output
 

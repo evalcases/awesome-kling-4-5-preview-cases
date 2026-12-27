@@ -9,7 +9,7 @@ A photorealistic surreal horror clip featuring eerie eye-covered lily blossoms b
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@h_ashizawaJP](https://x.com/h_ashizawaJP) |
-| Original post | 43k views · 259 likes · 22 reposts · 106 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 44k views · 261 likes · 22 reposts · 107 bookmarks · 5 replies (as of 2026-12-27) |
 
 ## Output
 

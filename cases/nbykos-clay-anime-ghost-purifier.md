@@ -9,7 +9,7 @@ A stop-motion clay-animation style short depicting a quirky ghost-purifying cont
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 4.7k views · 52 likes · 7 reposts · 13 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 4.8k views · 52 likes · 7 reposts · 13 bookmarks · 2 replies (as of 2026-12-27) |
 
 ## Output
 
