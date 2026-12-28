@@ -9,7 +9,7 @@ An anime fight between Gogeta and Vegito credited to Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 18k views · 597 likes · 95 reposts · 253 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 18k views · 598 likes · 95 reposts · 253 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Output
 

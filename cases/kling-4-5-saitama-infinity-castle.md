@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime action clip places Saitama inside the Infinity Castle.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Aiminithoughts](https://x.com/Aiminithoughts) |
-| Original post | 49k views · 199 likes · 15 reposts · 68 bookmarks · 3 replies (as of 2026-12-27) |
+| Original post | 49k views · 199 likes · 15 reposts · 67 bookmarks · 3 replies (as of 2026-12-28) |
 
 ## Output
 

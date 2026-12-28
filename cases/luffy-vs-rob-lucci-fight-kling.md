@@ -9,7 +9,7 @@ An anime fight between Luffy and Rob Lucci credited to Kling 4.5 Preview; the au
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Alexx__ai](https://x.com/Alexx__ai) |
-| Original post | 154k views · 1.3k likes · 125 reposts · 628 bookmarks · 90 replies (as of 2026-12-27) |
+| Original post | 154k views · 1.3k likes · 125 reposts · 627 bookmarks · 90 replies (as of 2026-12-28) |
 
 ## Output
 
