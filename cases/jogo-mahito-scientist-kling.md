@@ -9,7 +9,7 @@ A fan-made anime animation in which Jogo and Mahito enter another world and meet
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 15k views · 196 likes · 18 reposts · 83 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 44k views · 819 likes · 86 reposts · 335 bookmarks · 13 replies (as of 2026-12-28) |
 
 ## Output
 
