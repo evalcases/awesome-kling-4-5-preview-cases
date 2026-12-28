@@ -9,7 +9,7 @@ A flight off a cliff above a coastal city, generated with Kling 4.5 from one ref
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@zdz4vr](https://x.com/zdz4vr) |
-| Original post | 75k views · 401 likes · 27 reposts · 237 bookmarks · 29 replies (as of 2026-12-27) |
+| Original post | 76k views · 414 likes · 28 reposts · 246 bookmarks · 29 replies (as of 2026-12-28) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Childhood, teenage, and adult Eren appear together in a conversation across time
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@niwowish](https://x.com/niwowish) |
-| Original post | 10k views · 226 likes · 19 reposts · 97 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 10k views · 226 likes · 19 reposts · 96 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Output
 
