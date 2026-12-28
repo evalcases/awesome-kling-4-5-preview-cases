@@ -9,7 +9,7 @@ A stacked anime fight comparison, with Seedance 2.6 above Kling 4.5.
 | Models | [Seedance 2.6](https://github.com/evalcases/awesome-seedance-2-6-cases) vs [Kling 4.5 Preview](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Teachwilson6](https://x.com/Teachwilson6) |
-| Original post | 30k views · 291 likes · 282 reposts · 4 bookmarks · 18 replies (as of 2026-12-27) |
+| Original post | 31k views · 316 likes · 308 reposts · 4 bookmarks · 18 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ An anime scene of a boy facing a giant horned dragon in front of a waterfall, ma
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Ruth_Celyn](https://x.com/Ruth_Celyn) |
-| Original post | 28k views · 78 likes · 11 reposts · 13 bookmarks · 45 replies (as of 2026-12-27) |
+| Original post | 28k views · 79 likes · 11 reposts · 13 bookmarks · 46 replies (as of 2026-12-28) |
 
 ## Output
 

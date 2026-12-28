@@ -9,7 +9,7 @@ An anime clip in which Buggy drops the act, credited to Kling 4.5 and Astra 6.3 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@lagmini](https://x.com/lagmini) |
-| Original post | 29k views · 310 likes · 16 reposts · 121 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 152k views · 1.2k likes · 95 reposts · 420 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Output
 
