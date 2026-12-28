@@ -9,7 +9,7 @@ A Christmas clip that gives Naruto, and a few others, the Christmas they never g
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@madebycamara](https://x.com/madebycamara) |
-| Original post | 54k views · 2.1k likes · 237 reposts · 637 bookmarks · 13 replies (as of 2026-12-27) |
+| Original post | 57k views · 2.4k likes · 269 reposts · 691 bookmarks · 14 replies (as of 2026-12-28) |
 
 ## Output
 
