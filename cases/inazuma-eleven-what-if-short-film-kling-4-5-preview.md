@@ -9,7 +9,7 @@ A 171-second anime fan short film exploring an alternate storyline of Natsumi Ra
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@markevans_dark](https://x.com/markevans_dark) |
-| Original post | 104k views · 1.3k likes · 106 reposts · 578 bookmarks · 14 replies (as of 2026-12-27) |
+| Original post | 106k views · 1.3k likes · 107 reposts · 595 bookmarks · 14 replies (as of 2026-12-28) |
 
 ## Output
 
