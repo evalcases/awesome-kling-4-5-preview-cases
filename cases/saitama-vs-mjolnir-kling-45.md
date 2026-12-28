@@ -9,7 +9,7 @@ An anime fan animation of Saitama facing another figure across a field, made wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@goated](https://x.com/goated) |
-| Original post | 20k views · 238 likes · 17 reposts · 75 bookmarks · 9 replies (as of 2026-12-27) |
+| Original post | 22k views · 253 likes · 18 reposts · 82 bookmarks · 9 replies (as of 2026-12-28) |
 
 ## Output
 

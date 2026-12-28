@@ -9,7 +9,7 @@ Armored figures charge along a stone corridor at night in an Attack on Titan-sty
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@lagmini](https://x.com/lagmini) |
-| Original post | 252k views · 2.1k likes · 209 reposts · 776 bookmarks · 7 replies (as of 2026-12-27) |
+| Original post | 274k views · 2.4k likes · 241 reposts · 880 bookmarks · 7 replies (as of 2026-12-28) |
 
 ## Output
 

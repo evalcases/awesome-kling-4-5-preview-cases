@@ -9,7 +9,7 @@ Kling 4.5 Preview generated a fight between The Mask and Saitama.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 5.6k views · 73 likes · 11 reposts · 34 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 5.8k views · 74 likes · 11 reposts · 34 bookmarks · 2 replies (as of 2026-12-28) |
 
 ## Output
 
