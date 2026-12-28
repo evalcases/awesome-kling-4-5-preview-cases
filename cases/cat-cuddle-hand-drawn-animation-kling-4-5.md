@@ -9,7 +9,7 @@ A cozy hand-drawn illustration style animation of a girl cuddling a white cat, g
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 13k views · 654 likes · 91 reposts · 92 bookmarks · 17 replies (as of 2026-12-27) |
+| Original post | 14k views · 670 likes · 93 reposts · 99 bookmarks · 17 replies (as of 2026-12-28) |
 
 ## Output
 

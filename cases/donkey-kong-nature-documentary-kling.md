@@ -9,7 +9,7 @@ A nature-documentary style clip of a gorilla on a red lattice girder structure, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@lucataco](https://x.com/lucataco) |
-| Original post | 9.4k views · 101 likes · 3 reposts · 51 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 9.5k views · 101 likes · 3 reposts · 51 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Prompt
 

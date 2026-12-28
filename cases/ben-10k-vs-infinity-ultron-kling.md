@@ -9,7 +9,7 @@ An anime fight between Ben 10K and Infinity Ultron, made with Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 21k views · 987 likes · 75 reposts · 480 bookmarks · 11 replies (as of 2026-12-27) |
+| Original post | 349k views · 12k likes · 951 reposts · 4.5k bookmarks · 56 replies (as of 2026-12-28) |
 
 ## Output
 

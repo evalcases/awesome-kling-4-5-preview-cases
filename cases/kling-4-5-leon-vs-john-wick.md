@@ -9,7 +9,7 @@ Extended illustrated action scene of Leon S. Kennedy facing John Wick, made with
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@MoldyTrain](https://x.com/MoldyTrain) |
-| Original post | 159k views · 6.1k likes · 731 reposts · 2.7k bookmarks · 46 replies (as of 2026-12-27) |
+| Original post | 163k views · 6.3k likes · 766 reposts · 2.8k bookmarks · 49 replies (as of 2026-12-28) |
 
 ## Output
 
