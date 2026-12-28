@@ -9,7 +9,7 @@ An anime-style battle where Jedi and Sith armies collide, made with Kling 4.5 on
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@dolceaidev](https://x.com/dolceaidev) |
-| Original post | 20k views · 887 likes · 169 reposts · 424 bookmarks · 14 replies (as of 2026-12-27) |
+| Original post | 20k views · 902 likes · 170 reposts · 434 bookmarks · 15 replies (as of 2026-12-28) |
 
 ## Output
 

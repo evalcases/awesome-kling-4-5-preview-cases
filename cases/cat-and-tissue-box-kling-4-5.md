@@ -9,7 +9,7 @@ An anime-style clip of a cat pulling tissues out of a tissue box and ending up u
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@pan_soramame_da](https://x.com/pan_soramame_da) |
-| Original post | 21k views · 776 likes · 115 reposts · 168 bookmarks · 23 replies (as of 2026-12-27) |
+| Original post | 21k views · 778 likes · 115 reposts · 167 bookmarks · 23 replies (as of 2026-12-28) |
 
 ## Output
 

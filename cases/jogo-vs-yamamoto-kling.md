@@ -9,7 +9,7 @@ An anime fight between Jogo and Yamamoto, with impact frames and fire effects, m
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@vikktorrrre](https://x.com/vikktorrrre) |
-| Original post | 11k views · 60 likes · 3 reposts · 15 bookmarks · 14 replies (as of 2026-12-27) |
+| Original post | 14k views · 148 likes · 5 reposts · 38 bookmarks · 18 replies (as of 2026-12-28) |
 
 ## Output
 

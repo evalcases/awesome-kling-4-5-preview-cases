@@ -9,7 +9,7 @@ An anime clip mixes cartoon logic with a giant boot, fire, and a mountain struck
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@amirarianarjmnd](https://x.com/amirarianarjmnd) |
-| Original post | 70k views · 779 likes · 25 reposts · 426 bookmarks · 7 replies (as of 2026-12-27) |
+| Original post | 70k views · 779 likes · 25 reposts · 426 bookmarks · 7 replies (as of 2026-12-28) |
 
 ## Output
 
