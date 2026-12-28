@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime crossover clip places Luffy in Gear 5 opposite Kid Buu
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xislayy](https://x.com/xislayy) |
-| Original post | 47k views · 724 likes · 106 reposts · 321 bookmarks · 26 replies (as of 2026-12-27) |
+| Original post | 47k views · 723 likes · 106 reposts · 318 bookmarks · 26 replies (as of 2026-12-28) |
 
 ## Output
 
