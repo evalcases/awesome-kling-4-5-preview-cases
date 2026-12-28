@@ -9,7 +9,7 @@ A white heeled boot with a large pink bow stands in falling snow, from a clip ti
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@sarischerika](https://x.com/sarischerika) |
-| Original post | 7.7k views · 183 likes · 16 reposts · 59 bookmarks · 3 replies (as of 2026-12-27) |
+| Original post | 8.3k views · 189 likes · 16 reposts · 60 bookmarks · 3 replies (as of 2026-12-28) |
 
 ## Output
 

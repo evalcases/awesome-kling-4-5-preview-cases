@@ -9,7 +9,7 @@ A nanosuit soldier stands among jungle trees while a large Predator looms in the
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 7.2k views · 145 likes · 26 reposts · 49 bookmarks · 1 replies (as of 2026-12-27) |
+| Original post | 7.3k views · 148 likes · 25 reposts · 49 bookmarks · 1 replies (as of 2026-12-28) |
 
 ## Output
 
