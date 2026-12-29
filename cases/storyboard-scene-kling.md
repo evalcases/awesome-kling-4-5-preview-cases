@@ -9,7 +9,7 @@ A stylized animated scene from The Light Within, generated with Kling 4.5 while 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@henrydaubrez](https://x.com/henrydaubrez) |
-| Original post | 2.6k views · 90 likes · 5 reposts · 63 bookmarks · 10 replies (as of 2026-12-28) |
+| Original post | 19k views · 524 likes · 42 reposts · 452 bookmarks · 40 replies (as of 2026-12-29) |
 
 ## Output
 
