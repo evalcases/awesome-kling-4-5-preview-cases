@@ -9,7 +9,7 @@ Chainsaw Man: What If, episode 1, showing Reze's first day at Division 4, made w
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@double_burger_2](https://x.com/double_burger_2) |
-| Original post | 103k views · 1.7k likes · 165 reposts · 713 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 108k views · 1.8k likes · 178 reposts · 762 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Output
 

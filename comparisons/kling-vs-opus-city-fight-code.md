@@ -9,7 +9,7 @@ A stacked comparison shows a Kling 4.5 city fight above and an Opus 5.6 pure-cod
 | Models | [Kling 4.5 Preview](../README.md) vs [Claude Opus 5.6](https://github.com/evalcases/awesome-claude-opus-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@aehyok](https://x.com/aehyok) |
-| Original post | 13k views · 123 likes · 8 reposts · 39 bookmarks · 10 replies (as of 2026-12-28) |
+| Original post | 13k views · 123 likes · 8 reposts · 39 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Prompt
 
