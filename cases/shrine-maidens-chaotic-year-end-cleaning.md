@@ -9,7 +9,7 @@ Five anime shrine maidens try to clean together, while energetic sweeping fills 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@yumesyokunin](https://x.com/yumesyokunin) |
-| Original post | 3.1k views · 258 likes · 35 reposts · 31 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 3.6k views · 302 likes · 42 reposts · 39 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 

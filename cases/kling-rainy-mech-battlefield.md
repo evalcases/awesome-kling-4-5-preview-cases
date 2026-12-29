@@ -9,7 +9,7 @@ A science-fiction battle video shows airships, armored soldiers, and giant walki
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@CuriousOne_01](https://x.com/CuriousOne_01) |
-| Original post | 15k views · 360 likes · 41 reposts · 114 bookmarks · 10 replies (as of 2026-12-29) |
+| Original post | 27k views · 467 likes · 50 reposts · 154 bookmarks · 12 replies (as of 2026-12-29) |
 
 ## Output
 
