@@ -9,7 +9,7 @@ An illustrated clip titled Cats Only, showing a girl and a cat looking out from 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 11k views · 358 likes · 41 reposts · 69 bookmarks · 10 replies (as of 2026-12-28) |
+| Original post | 195k views · 2.6k likes · 197 reposts · 923 bookmarks · 26 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An animation of the Demon Slayer ending with Tanjiro as the demon king, made wit
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Venomz0_](https://x.com/Venomz0_) |
-| Original post | 103k views · 1.7k likes · 158 reposts · 636 bookmarks · 20 replies (as of 2026-12-28) |
+| Original post | 110k views · 1.8k likes · 158 reposts · 658 bookmarks · 21 replies (as of 2026-12-29) |
 
 ## Output
 

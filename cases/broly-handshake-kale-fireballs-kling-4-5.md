@@ -9,7 +9,7 @@ An anime scene of Broly shouting in a snowy mountain landscape, described as Bro
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@despicable_arts](https://x.com/despicable_arts) |
-| Original post | 46k views · 2k likes · 177 reposts · 723 bookmarks · 39 replies (as of 2026-12-28) |
+| Original post | 46k views · 2.1k likes · 181 reposts · 729 bookmarks · 40 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Part 1 of an anime episode in which Satan claims the body of Moses and Michael s
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Xydespair](https://x.com/Xydespair) |
-| Original post | 34k views · 513 likes · 74 reposts · 149 bookmarks · 9 replies (as of 2026-12-28) |
+| Original post | 36k views · 545 likes · 82 reposts · 157 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Output
 
