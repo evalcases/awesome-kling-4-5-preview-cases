@@ -9,7 +9,7 @@ An anime action clip in which Goku saves Midnight and fights Gigantomachia, made
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 28k views · 1k likes · 119 reposts · 439 bookmarks · 23 replies (as of 2026-12-28) |
+| Original post | 33k views · 1.2k likes · 135 reposts · 493 bookmarks · 25 replies (as of 2026-12-29) |
 
 ## Output
 

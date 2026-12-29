@@ -9,7 +9,7 @@ An anime battle bringing together three generations of Sasuke. Made with Kling 4
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@NACHOS2D_](https://x.com/NACHOS2D_) |
-| Original post | 164k views · 4.1k likes · 539 reposts · 1.5k bookmarks · 41 replies (as of 2026-12-28) |
+| Original post | 166k views · 4.1k likes · 539 reposts · 1.5k bookmarks · 41 replies (as of 2026-12-29) |
 
 ## Output
 
