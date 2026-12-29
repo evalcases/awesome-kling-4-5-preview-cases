@@ -9,7 +9,7 @@ Unofficial live-action fan recreation of Evo Moment 37, with Ken down to one pix
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@hype_boyo](https://x.com/hype_boyo) |
-| Original post | 33k views · 330 likes · 50 reposts · 145 bookmarks · 11 replies (as of 2026-12-28) |
+| Original post | 44k views · 433 likes · 64 reposts · 205 bookmarks · 12 replies (as of 2026-12-29) |
 
 ## Output
 
