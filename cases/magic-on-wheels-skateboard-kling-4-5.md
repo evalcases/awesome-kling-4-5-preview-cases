@@ -9,7 +9,7 @@ An anime clip titled "Magic on Wheels", with a girl on a skateboard in a hand-dr
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 33k views · 936 likes · 130 reposts · 250 bookmarks · 35 replies (as of 2026-12-28) |
+| Original post | 35k views · 983 likes · 133 reposts · 266 bookmarks · 35 replies (as of 2026-12-29) |
 
 ## Output
 
