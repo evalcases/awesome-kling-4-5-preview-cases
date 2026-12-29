@@ -9,7 +9,7 @@ A 30-second photorealistic prehistoric romantic comedy made with Kling 4.5. A wi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Primee32](https://x.com/Primee32) |
-| Original post | 5.8k views · 21 likes · 3 reposts · 8 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 24k views · 89 likes · 6 reposts · 33 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Prompt
 

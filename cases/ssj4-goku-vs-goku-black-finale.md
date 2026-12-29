@@ -9,7 +9,7 @@ An AI fan animation made with Kling 4.5 shows SSJ4 Goku facing Goku Black in a f
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 64k views · 2.5k likes · 264 reposts · 967 bookmarks · 51 replies (as of 2026-12-28) |
+| Original post | 743k views · 8.8k likes · 998 reposts · 3.4k bookmarks · 124 replies (as of 2026-12-29) |
 
 ## Output
 
