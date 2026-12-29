@@ -9,7 +9,7 @@ An anime battle video made with Kling 4.5, pitting Luck against Kakashi and Kill
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Snipyyz](https://x.com/Snipyyz) |
-| Original post | 3.6k views · 98 likes · 10 reposts · 43 bookmarks · 0 replies (as of 2026-12-28) |
+| Original post | 3.7k views · 99 likes · 10 reposts · 45 bookmarks · 0 replies (as of 2026-12-29) |
 
 ## Output
 

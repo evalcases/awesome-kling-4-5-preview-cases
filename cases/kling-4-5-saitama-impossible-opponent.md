@@ -9,7 +9,7 @@ Two-minute anime crossover fight video featuring Saitama against an impossible o
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 1.4M views · 7.3k likes · 349 reposts · 2.1k bookmarks · 46 replies (as of 2026-12-28) |
+| Original post | 1.4M views · 7.6k likes · 367 reposts · 2.2k bookmarks · 47 replies (as of 2026-12-29) |
 
 ## Output
 
