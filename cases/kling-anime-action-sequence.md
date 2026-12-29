@@ -9,7 +9,7 @@ Kling 4.5 Preview generated a fast 2D anime action sequence with fight choreogra
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Miatech0](https://x.com/Miatech0) |
-| Original post | 39k views · 312 likes · 95 reposts · 2 bookmarks · 37 replies (as of 2026-12-28) |
+| Original post | 44k views · 314 likes · 95 reposts · 2 bookmarks · 40 replies (as of 2026-12-29) |
 
 ## Output
 

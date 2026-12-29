@@ -9,7 +9,7 @@ A Kling recreation of a favorite JoJo Stone Ocean scene that the author says was
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 1.2M views · 1.9k likes · 77 reposts · 665 bookmarks · 50 replies (as of 2026-12-28) |
+| Original post | 1.3M views · 2k likes · 80 reposts · 694 bookmarks · 50 replies (as of 2026-12-29) |
 
 ## Output
 

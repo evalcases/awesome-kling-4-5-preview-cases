@@ -9,7 +9,7 @@ An anime animation in which girls from a pose reference sheet dance, including a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 3.5k views · 92 likes · 9 reposts · 17 bookmarks · 0 replies (as of 2026-12-28) |
+| Original post | 18k views · 229 likes · 20 reposts · 55 bookmarks · 0 replies (as of 2026-12-29) |
 
 ## Output
 

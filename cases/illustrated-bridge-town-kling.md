@@ -9,7 +9,7 @@ An illustrated animation of a blonde girl leaning on a stone bridge above a cana
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 32k views · 942 likes · 73 reposts · 329 bookmarks · 15 replies (as of 2026-12-28) |
+| Original post | 152k views · 2.9k likes · 228 reposts · 1.1k bookmarks · 31 replies (as of 2026-12-29) |
 
 ## Output
 

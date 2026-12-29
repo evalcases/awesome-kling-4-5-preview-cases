@@ -9,7 +9,7 @@ A cinematic desert scene shows a cloaked figure standing on a cliff above a vast
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@anglina0514](https://x.com/anglina0514) |
-| Original post | 233k views · 3.2k likes · 228 reposts · 1.3k bookmarks · 16 replies (as of 2026-12-28) |
+| Original post | 252k views · 3.4k likes · 241 reposts · 1.4k bookmarks · 16 replies (as of 2026-12-29) |
 
 ## Output
 
