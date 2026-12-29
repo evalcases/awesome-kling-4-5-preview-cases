@@ -9,7 +9,7 @@ An anime-style crossover battle video featuring iconic anime characters fighting
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 599k views · 3.2k likes · 290 reposts · 1.3k bookmarks · 25 replies (as of 2026-12-28) |
+| Original post | 613k views · 3.2k likes · 290 reposts · 1.4k bookmarks · 25 replies (as of 2026-12-29) |
 
 ## Output
 
