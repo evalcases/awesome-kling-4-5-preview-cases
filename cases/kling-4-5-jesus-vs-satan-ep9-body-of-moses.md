@@ -9,7 +9,7 @@ Fan-made anime short episode depicting Archangel Michael disputing with Satan ov
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@Xydespair](https://x.com/Xydespair) |
-| Original post | 11k views · 174 likes · 34 reposts · 42 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 19k views · 322 likes · 58 reposts · 83 bookmarks · 9 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Fan-made Bleach and Jujutsu Kaisen crossover anime fight showing Jogo and Mahito
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 5.6k views · 82 likes · 12 reposts · 43 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 19k views · 328 likes · 39 reposts · 125 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Short stylized 2D hand-drawn fishing animation showing an angler reeling in a sp
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@xIrissy](https://x.com/xIrissy) |
-| Original post | 2.4k views · 349 likes · 177 reposts · 96 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 125k views · 431 likes · 186 reposts · 129 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Output
 

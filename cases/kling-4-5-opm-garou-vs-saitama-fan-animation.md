@@ -9,7 +9,7 @@ Fan-made One Punch Man manga chapters 211-213 Garou vs Saitama fight animation g
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Queen_khan143](https://x.com/Queen_khan143) |
-| Original post | 4.6k views · 323 likes · 76 reposts · 115 bookmarks · 8 replies (as of 2026-12-28) |
+| Original post | 67k views · 1.4k likes · 155 reposts · 535 bookmarks · 29 replies (as of 2026-12-29) |
 
 ## Output
 

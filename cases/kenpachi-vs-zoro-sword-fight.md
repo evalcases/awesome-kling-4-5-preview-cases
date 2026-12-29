@@ -9,7 +9,7 @@ A Kling 4.5 Preview anime sword fight between Kenpachi and Zoro, with aerial vie
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DiabloNemesis](https://x.com/DiabloNemesis) |
-| Original post | 285k views · 7.3k likes · 577 reposts · 2k bookmarks · 78 replies (as of 2026-12-28) |
+| Original post | 285k views · 7.3k likes · 576 reposts · 2k bookmarks · 78 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Classic 90s anime OVA-style supersonic aerial battle between Invincible and Futu
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 3.3k views · 99 likes · 9 reposts · 30 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 30k views · 821 likes · 88 reposts · 327 bookmarks · 35 replies (as of 2026-12-29) |
 
 ## Output
 
