@@ -9,7 +9,7 @@ An anime scene imagines Minato and Kushina meeting their grandson across three U
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ArsKhafid](https://x.com/ArsKhafid) |
-| Original post | 242k views · 5.9k likes · 666 reposts · 2k bookmarks · 22 replies (as of 2026-12-29) |
+| Original post | 255k views · 6k likes · 677 reposts · 2k bookmarks · 22 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 30-second action video of a fictional nighttime winter sports final, generated
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ai_lifehack55](https://x.com/ai_lifehack55) |
-| Original post | 2.3k views · 115 likes · 24 reposts · 11 bookmarks · 4 replies (as of 2026-12-29) |
+| Original post | 2.6k views · 123 likes · 26 reposts · 12 bookmarks · 4 replies (as of 2026-12-29) |
 
 ## Prompt
 

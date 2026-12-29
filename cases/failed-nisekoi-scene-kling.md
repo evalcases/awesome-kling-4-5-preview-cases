@@ -9,7 +9,7 @@ Kling 4.5 generated a Nisekoi scene that the author calls failed because Chitoge
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 23k views · 103 likes · 6 reposts · 63 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 26k views · 112 likes · 8 reposts · 68 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 

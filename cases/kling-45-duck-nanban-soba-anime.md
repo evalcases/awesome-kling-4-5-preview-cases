@@ -9,7 +9,7 @@ A 45-second hand-drawn anime cooking sequence that prepares duck nanban soba, ma
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@ozuozuai99](https://x.com/ozuozuai99) |
-| Original post | 30k views · 348 likes · 47 reposts · 165 bookmarks · 10 replies (as of 2026-12-29) |
+| Original post | 31k views · 355 likes · 47 reposts · 168 bookmarks · 10 replies (as of 2026-12-29) |
 
 ## Prompt
 
