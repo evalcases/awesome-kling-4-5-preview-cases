@@ -9,7 +9,7 @@ An anime battle between Mega Charizard Y and Mega Charizard X, made with Kling 4
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticAnnabe](https://x.com/SarcasticAnnabe) |
-| Original post | 1.2M views · 12k likes · 1k reposts · 2.8k bookmarks · 58 replies (as of 2026-12-29) |
+| Original post | 1.4M views · 12k likes · 1.1k reposts · 3.1k bookmarks · 67 replies (as of 2026-12-30) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A hand-drawn short of a girl and a black cat that will not stay home, made with 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 13k views · 512 likes · 93 reposts · 63 bookmarks · 16 replies (as of 2026-12-29) |
+| Original post | 14k views · 547 likes · 97 reposts · 74 bookmarks · 16 replies (as of 2026-12-30) |
 
 ## Output
 
