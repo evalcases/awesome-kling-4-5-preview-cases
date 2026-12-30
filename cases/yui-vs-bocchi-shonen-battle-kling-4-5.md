@@ -9,7 +9,7 @@ A shonen-style anime battle between Hirasawa Yui and Gotoh Hitori, with guitar a
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@gezzton](https://x.com/gezzton) |
-| Original post | 11k views · 533 likes · 62 reposts · 202 bookmarks · 4 replies (as of 2026-12-29) |
+| Original post | 11k views · 533 likes · 62 reposts · 201 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 

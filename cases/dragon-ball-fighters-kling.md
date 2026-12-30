@@ -9,7 +9,7 @@ An anime Dragon Ball sequence featuring Goku, Vegeta, Gogeta, Beerus, and Whis, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xEmiliayy](https://x.com/xEmiliayy) |
-| Original post | 8.6k views · 432 likes · 99 reposts · 241 bookmarks · 8 replies (as of 2026-12-29) |
+| Original post | 9.3k views · 443 likes · 99 reposts · 246 bookmarks · 8 replies (as of 2026-12-30) |
 
 ## Output
 
