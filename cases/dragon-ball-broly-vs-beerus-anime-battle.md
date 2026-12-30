@@ -9,7 +9,7 @@ A 3-minute-48-second anime action fight sequence pitting Broly against Beerus in
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticAnnabe](https://x.com/SarcasticAnnabe) |
-| Original post | 73k views · 1.2k likes · 174 reposts · 521 bookmarks · 14 replies (as of 2026-12-29) |
+| Original post | 75k views · 1.2k likes · 181 reposts · 532 bookmarks · 14 replies (as of 2026-12-30) |
 
 ## Output
 

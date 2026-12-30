@@ -9,7 +9,7 @@ Emotional 45-second anime crossover fan video where Goku rescues Seita and Setsu
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@wcaianime](https://x.com/wcaianime) |
-| Original post | 1.6M views · 17k likes · 2.2k reposts · 3.6k bookmarks · 450 replies (as of 2026-12-29) |
+| Original post | 1.6M views · 17k likes · 2.2k reposts · 3.5k bookmarks · 450 replies (as of 2026-12-30) |
 
 ## Output
 

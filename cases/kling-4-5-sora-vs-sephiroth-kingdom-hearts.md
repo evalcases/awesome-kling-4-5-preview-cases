@@ -9,7 +9,7 @@
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@LuThe2nd](https://x.com/LuThe2nd) |
-| Original post | 143k views · 3.9k likes · 508 reposts · 1.5k bookmarks · 47 replies (as of 2026-12-29) |
+| Original post | 144k views · 3.9k likes · 512 reposts · 1.5k bookmarks · 47 replies (as of 2026-12-30) |
 
 ## Output
 
