@@ -9,7 +9,7 @@ An illustrated animated short follows the feet of two people as they meet and mo
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@aimikoda](https://x.com/aimikoda) |
-| Original post | 3.4k views · 95 likes · 9 reposts · 17 bookmarks · 17 replies (as of 2026-12-29) |
+| Original post | 78k views · 1.3k likes · 66 reposts · 621 bookmarks · 54 replies (as of 2026-12-30) |
 
 ## Output
 
