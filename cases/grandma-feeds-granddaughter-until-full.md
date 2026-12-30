@@ -9,7 +9,7 @@ A girl returns to the countryside, where her grandmother keeps serving food unti
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 6.9k views · 415 likes · 74 reposts · 66 bookmarks · 9 replies (as of 2026-12-29) |
+| Original post | 70k views · 3.5k likes · 476 reposts · 753 bookmarks · 45 replies (as of 2026-12-30) |
 
 ## Output
 
