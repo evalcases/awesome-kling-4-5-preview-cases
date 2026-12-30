@@ -9,7 +9,7 @@ A fight scene between Shadow and Amy made with Kling 4.5.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ChaceDubose](https://x.com/ChaceDubose) |
-| Original post | 13k views · 482 likes · 56 reposts · 260 bookmarks · 12 replies (as of 2026-12-29) |
+| Original post | 13k views · 511 likes · 62 reposts · 283 bookmarks · 13 replies (as of 2026-12-30) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An anime action sequence with glowing energy attacks, sparks and sword clashes i
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@xEmiliayy](https://x.com/xEmiliayy) |
-| Original post | 1.8M views · 13k likes · 1.2k reposts · 4.2k bookmarks · 299 replies (as of 2026-12-29) |
+| Original post | 1.8M views · 13k likes · 1.2k reposts · 4.2k bookmarks · 302 replies (as of 2026-12-30) |
 
 ## Output
 

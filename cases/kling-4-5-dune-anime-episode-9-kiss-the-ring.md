@@ -9,7 +9,7 @@ Anime episode imagining Dune, where the Emperor kneels before Paul, made with Kl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@anglina0514](https://x.com/anglina0514) |
-| Original post | 15k views · 440 likes · 57 reposts · 207 bookmarks · 3 replies (as of 2026-12-29) |
+| Original post | 15k views · 472 likes · 59 reposts · 216 bookmarks · 3 replies (as of 2026-12-30) |
 
 ## Output
 
