@@ -9,7 +9,7 @@ A 46-second anime-style scenic animation generated with Kling 4.5 Preview featur
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-scenery](https://www.evalcases.com/categories/video-scenery) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 9.5k views · 305 likes · 33 reposts · 108 bookmarks · 17 replies (as of 2026-12-30) |
+| Original post | 10k views · 307 likes · 33 reposts · 108 bookmarks · 17 replies (as of 2026-12-30) |
 
 ## Output
 

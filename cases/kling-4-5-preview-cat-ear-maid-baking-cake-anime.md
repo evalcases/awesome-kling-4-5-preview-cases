@@ -9,7 +9,7 @@ A 45-second cozy anime short film generated with Kling 4.5 Preview showing a cat
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 19k views · 1k likes · 170 reposts · 121 bookmarks · 32 replies (as of 2026-12-30) |
+| Original post | 19k views · 1k likes · 171 reposts · 122 bookmarks · 32 replies (as of 2026-12-30) |
 
 ## Output
 

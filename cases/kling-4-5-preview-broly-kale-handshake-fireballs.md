@@ -9,7 +9,7 @@ A Dragon Ball anime comedy clip made with Kling 4.5: Broly offers a handshake, K
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Vikash_Sharma33](https://x.com/Vikash_Sharma33) |
-| Original post | 5.9k views · 155 likes · 19 reposts · 54 bookmarks · 4 replies (as of 2026-12-30) |
+| Original post | 6k views · 155 likes · 19 reposts · 53 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 
