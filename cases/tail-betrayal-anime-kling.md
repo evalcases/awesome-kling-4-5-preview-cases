@@ -9,7 +9,7 @@ An anime scene shows a white-haired girl with small wings standing outside a gla
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@sarischerika](https://x.com/sarischerika) |
-| Original post | 83k views · 1.7k likes · 139 reposts · 739 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 106k views · 2.2k likes · 175 reposts · 942 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 

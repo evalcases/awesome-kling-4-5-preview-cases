@@ -9,7 +9,7 @@ A Kling 4.5 figure-skating video titled Dance of the Black Bird.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@yachimat_manga](https://x.com/yachimat_manga) |
-| Original post | 3.6k views · 76 likes · 6 reposts · 20 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 4k views · 82 likes · 6 reposts · 21 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 

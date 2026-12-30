@@ -9,7 +9,7 @@ A realistic kickboxing scene in which one fighter delivers a high kick while the
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@EEJ_OOXO](https://x.com/EEJ_OOXO) |
-| Original post | 127k views · 1.9k likes · 190 reposts · 906 bookmarks · 34 replies (as of 2026-12-29) |
+| Original post | 151k views · 2.2k likes · 218 reposts · 1k bookmarks · 39 replies (as of 2026-12-30) |
 
 ## Output
 

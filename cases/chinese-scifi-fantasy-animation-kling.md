@@ -9,7 +9,7 @@ A 3D animation clip that the author compares with current domestic 3D animation,
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@niwowish](https://x.com/niwowish) |
-| Original post | 3.9k views · 46 likes · 6 reposts · 46 bookmarks · 4 replies (as of 2026-12-29) |
+| Original post | 3.9k views · 46 likes · 6 reposts · 46 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Prompt
 

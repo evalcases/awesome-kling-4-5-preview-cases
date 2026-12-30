@@ -9,7 +9,7 @@ A hand-drawn animated tiger and bear trade blows in a jungle clearing until the 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@migrok293703](https://x.com/migrok293703) |
-| Original post | 3k views · 146 likes · 19 reposts · 71 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 14k views · 577 likes · 69 reposts · 279 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 

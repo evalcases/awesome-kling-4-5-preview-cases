@@ -9,7 +9,7 @@ A Dragon Ball GT fight between Super Saiyan 4 Gogeta and Omega Shenron.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Alessa_110](https://x.com/Alessa_110) |
-| Original post | 4.4k views · 293 likes · 93 reposts · 166 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 4.4k views · 291 likes · 91 reposts · 166 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Output
 

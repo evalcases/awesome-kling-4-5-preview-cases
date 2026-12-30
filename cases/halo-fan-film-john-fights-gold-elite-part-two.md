@@ -9,7 +9,7 @@ The second part of an unofficial Halo fan film shows John fighting a gold Elite 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JSFILMZ0412](https://x.com/JSFILMZ0412) |
-| Original post | 8.7k views · 349 likes · 42 reposts · 127 bookmarks · 30 replies (as of 2026-12-29) |
+| Original post | 32k views · 1k likes · 119 reposts · 345 bookmarks · 67 replies (as of 2026-12-30) |
 
 ## Output
 
