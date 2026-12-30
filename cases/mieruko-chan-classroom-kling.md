@@ -9,7 +9,7 @@ An anime classroom scene from Mieruko-chan, with a ghost reflected in the mirror
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 1.3M views · 3.7k likes · 142 reposts · 986 bookmarks · 17 replies (as of 2026-12-29) |
+| Original post | 1.7M views · 5.4k likes · 229 reposts · 1.4k bookmarks · 21 replies (as of 2026-12-30) |
 
 ## Output
 
