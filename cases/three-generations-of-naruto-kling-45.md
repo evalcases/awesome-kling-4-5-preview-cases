@@ -9,7 +9,7 @@ Three versions of Naruto stand together under a blue sky, made with Kling 4.5.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@aminenovalto](https://x.com/aminenovalto) |
-| Original post | 13k views · 223 likes · 29 reposts · 75 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 13k views · 222 likes · 29 reposts · 75 bookmarks · 1 replies (as of 2026-12-30) |
 
 ## Output
 
