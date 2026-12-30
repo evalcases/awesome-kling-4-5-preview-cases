@@ -9,7 +9,7 @@ An anime scene places three generations of Sasuke beneath cherry blossoms, creat
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Cupang1997](https://x.com/Cupang1997) |
-| Original post | 475k views · 13k likes · 1.3k reposts · 4.1k bookmarks · 64 replies (as of 2026-12-29) |
+| Original post | 487k views · 13k likes · 1.4k reposts · 4.2k bookmarks · 64 replies (as of 2026-12-30) |
 
 ## Output
 

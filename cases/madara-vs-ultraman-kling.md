@@ -9,7 +9,7 @@ An anime battle between Madara Uchiha and Ultraman, made with Kling 4.5 Preview.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 8.5k views · 346 likes · 56 reposts · 253 bookmarks · 8 replies (as of 2026-12-29) |
+| Original post | 8.8k views · 346 likes · 55 reposts · 251 bookmarks · 8 replies (as of 2026-12-30) |
 
 ## Output
 

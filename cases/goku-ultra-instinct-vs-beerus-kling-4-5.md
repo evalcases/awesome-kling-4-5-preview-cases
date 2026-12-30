@@ -9,7 +9,7 @@ An anime battle between Goku in Ultra Instinct and Beerus, made with Kling 4.5 P
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@SarcasticIsabel](https://x.com/SarcasticIsabel) |
-| Original post | 109k views · 2.1k likes · 247 reposts · 671 bookmarks · 20 replies (as of 2026-12-29) |
+| Original post | 110k views · 2.1k likes · 254 reposts · 682 bookmarks · 20 replies (as of 2026-12-30) |
 
 ## Output
 
