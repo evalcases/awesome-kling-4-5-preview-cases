@@ -9,7 +9,7 @@ Students scramble for the last bread roll at a wizarding school, only for an eld
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 4.7k views · 187 likes · 32 reposts · 20 bookmarks · 5 replies (as of 2026-12-29) |
+| Original post | 13k views · 442 likes · 72 reposts · 53 bookmarks · 16 replies (as of 2026-12-30) |
 
 ## Output
 
