@@ -9,7 +9,7 @@ A live-action cinematic Chinese wuxia martial arts fight test demonstrating high
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@alupbn121](https://x.com/alupbn121) |
-| Original post | 14k views · 114 likes · 8 reposts · 43 bookmarks · 6 replies (as of 2026-12-29) |
+| Original post | 14k views · 114 likes · 8 reposts · 43 bookmarks · 6 replies (as of 2026-12-30) |
 
 ## Output
 

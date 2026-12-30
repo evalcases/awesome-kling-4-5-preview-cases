@@ -9,7 +9,7 @@ A pink-haired 2D character eats cotton candy and plays carnival games against a 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@GlitterPixely](https://x.com/GlitterPixely) |
-| Original post | 4.3k views · 132 likes · 8 reposts · 101 bookmarks · 16 replies (as of 2026-12-29) |
+| Original post | 16k views · 489 likes · 23 reposts · 435 bookmarks · 35 replies (as of 2026-12-30) |
 
 ## Prompt
 
