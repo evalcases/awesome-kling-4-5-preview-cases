@@ -9,7 +9,7 @@ Two powerful fighters clash across a desert and outer space in an explosive anim
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 5.9k views · 122 likes · 14 reposts · 47 bookmarks · 7 replies (as of 2026-12-30) |
+| Original post | 6.8k views · 132 likes · 15 reposts · 47 bookmarks · 7 replies (as of 2026-12-31) |
 
 ## Output
 
