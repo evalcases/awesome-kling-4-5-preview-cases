@@ -9,7 +9,7 @@ An action scene follows a fight inside a narrow train carriage featuring a maid 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Sabitamago](https://x.com/Sabitamago) |
-| Original post | 22k views · 810 likes · 124 reposts · 345 bookmarks · 29 replies (as of 2026-12-31) |
+| Original post | 26k views · 967 likes · 147 reposts · 420 bookmarks · 30 replies (as of 2026-12-31) |
 
 ## Output
 
