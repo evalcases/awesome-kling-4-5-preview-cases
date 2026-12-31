@@ -9,7 +9,7 @@ Kling 4.5 generated a Dragon Ball AF fan fight in which Gogeta SSJ4 attacks and 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@despicable_arts](https://x.com/despicable_arts) |
-| Original post | 4.1k views · 111 likes · 20 reposts · 60 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 4.2k views · 113 likes · 21 reposts · 60 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 
