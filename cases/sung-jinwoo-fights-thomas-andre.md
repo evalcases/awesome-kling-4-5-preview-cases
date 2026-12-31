@@ -9,7 +9,7 @@ A seven-minute AI animation depicting the Solo Leveling fight between Sung Jinwo
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@kylegtech](https://x.com/kylegtech) |
-| Original post | 3k views · 71 likes · 11 reposts · 12 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 87k views · 846 likes · 78 reposts · 357 bookmarks · 14 replies (as of 2026-12-31) |
 
 ## Output
 

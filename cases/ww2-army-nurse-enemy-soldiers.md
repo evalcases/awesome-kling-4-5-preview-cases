@@ -9,7 +9,7 @@ An anime-style clip made with Kling 4.5 shows a WW2 army nurse leaning over a ba
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@TechieBySA](https://x.com/TechieBySA) |
-| Original post | 176k views · 918 likes · 71 reposts · 435 bookmarks · 21 replies (as of 2026-12-30) |
+| Original post | 202k views · 1k likes · 77 reposts · 492 bookmarks · 21 replies (as of 2026-12-31) |
 
 ## Output
 
