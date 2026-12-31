@@ -6,7 +6,7 @@ Two video models animate the same starting frame of a white-cloaked knight facin
 
 | | |
 |---|---|
-| Models | [MAGI-2.5](https://www.evalcases.com/models/magi-2-5) vs [Kling 4.5 Preview](../README.md) |
+| Models | [MAGI-2.5](https://github.com/evalcases/awesome-magi-2-5-cases) vs [Kling 4.5 Preview](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Iancu_ai](https://x.com/Iancu_ai) |
 | Original post | 16k views · 101 likes · 6 reposts · 43 bookmarks · 18 replies (as of 2026-12-30) |
