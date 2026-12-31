@@ -9,7 +9,7 @@
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@mosopnyq6](https://x.com/mosopnyq6) |
-| Original post | 439k views · 1.3k likes · 87 reposts · 643 bookmarks · 2 replies (as of 2026-12-30) |
+| Original post | 459k views · 1.4k likes · 98 reposts · 677 bookmarks · 2 replies (as of 2026-12-31) |
 
 ## Output
 
