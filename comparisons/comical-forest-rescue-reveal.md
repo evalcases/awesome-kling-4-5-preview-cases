@@ -9,7 +9,7 @@ Two video models generate the same forest rescue scene using one shared prompt.
 | Models | [Kling 4.5 Preview](../README.md) vs [Muse Video 2](https://github.com/evalcases/awesome-muse-video-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@ItsAIAndy](https://x.com/ItsAIAndy) |
-| Original post | 613k views · 1.1k likes · 21 reposts · 345 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 696k views · 1.3k likes · 31 reposts · 429 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

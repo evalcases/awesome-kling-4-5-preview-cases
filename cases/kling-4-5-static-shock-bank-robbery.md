@@ -9,7 +9,7 @@ One-take live-action scene of Static Shock flying from rooftops into a bank robb
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@IssaCheckmate](https://x.com/IssaCheckmate) |
-| Original post | 78k views · 2.7k likes · 396 reposts · 845 bookmarks · 62 replies (as of 2026-12-31) |
+| Original post | 80k views · 2.8k likes · 400 reposts · 882 bookmarks · 64 replies (as of 2026-12-31) |
 
 ## Output
 

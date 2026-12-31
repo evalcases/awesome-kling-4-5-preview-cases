@@ -9,7 +9,7 @@ An anime action clip of a girl swinging a long weapon at a giant armored monster
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iiamjeph](https://x.com/iiamjeph) |
-| Original post | 12k views · 163 likes · 10 reposts · 27 bookmarks · 90 replies (as of 2026-12-31) |
+| Original post | 12k views · 163 likes · 9 reposts · 28 bookmarks · 90 replies (as of 2026-12-31) |
 
 ## Output
 

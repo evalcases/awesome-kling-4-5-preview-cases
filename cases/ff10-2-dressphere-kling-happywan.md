@@ -9,7 +9,7 @@ Two separate transformation clips based on Final Fantasy X-2 dresspheres. The fi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@leather_heropin](https://x.com/leather_heropin) |
-| Original post | 14k views · 109 likes · 16 reposts · 41 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 14k views · 110 likes · 16 reposts · 42 bookmarks · 5 replies (as of 2026-12-31) |
 
 ## Output
 
