@@ -9,7 +9,7 @@ Sailor Mars and Sailor Mercury combine fire and water attacks to fight the DD Gi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@deuceala](https://x.com/deuceala) |
-| Original post | 18k views · 568 likes · 84 reposts · 196 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 20k views · 642 likes · 94 reposts · 220 bookmarks · 3 replies (as of 2026-12-31) |
 
 ## Output
 
