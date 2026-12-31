@@ -9,7 +9,7 @@ Two travelers traverse a desert beside a giant sandworm in an anime-style scene 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@deedydas](https://x.com/deedydas) |
-| Original post | 49k views · 564 likes · 31 reposts · 380 bookmarks · 114 replies (as of 2026-12-30) |
+| Original post | 56k views · 586 likes · 33 reposts · 394 bookmarks · 123 replies (as of 2026-12-31) |
 
 ## Output
 

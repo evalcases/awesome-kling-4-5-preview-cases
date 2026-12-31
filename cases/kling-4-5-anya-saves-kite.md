@@ -9,7 +9,7 @@ Anime fan animation in which Anya saves Kite and fights Neferpitou, made with Kl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@shishirdotai](https://x.com/shishirdotai) |
-| Original post | 212k views · 2.4k likes · 262 reposts · 853 bookmarks · 18 replies (as of 2026-12-30) |
+| Original post | 217k views · 2.5k likes · 279 reposts · 891 bookmarks · 19 replies (as of 2026-12-31) |
 
 ## Output
 
