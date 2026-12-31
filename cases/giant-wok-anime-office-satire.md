@@ -9,7 +9,7 @@ A giant iron wok crashes into an office building and is passed from manager to m
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@xiaomovps](https://x.com/xiaomovps) |
-| Original post | 10k views · 190 likes · 12 reposts · 38 bookmarks · 11 replies (as of 2026-12-30) |
+| Original post | 50k views · 258 likes · 17 reposts · 77 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Prompt
 
