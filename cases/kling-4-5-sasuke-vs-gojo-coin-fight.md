@@ -9,7 +9,7 @@ Anime fight between Sasuke and Gojo built around a coin Gojo gave him as a kid, 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@DRPC777](https://x.com/DRPC777) |
-| Original post | 28k views · 108 likes · 27 reposts · 5 bookmarks · 40 replies (as of 2026-12-30) |
+| Original post | 29k views · 110 likes · 27 reposts · 6 bookmarks · 41 replies (as of 2026-12-31) |
 
 ## Output
 

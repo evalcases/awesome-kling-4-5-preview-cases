@@ -9,7 +9,7 @@ A fan animation of One-Tail Naruto fighting Curse Mark Sasuke at the Valley of t
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@dolceaidev](https://x.com/dolceaidev) |
-| Original post | 46k views · 1.3k likes · 170 reposts · 642 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 46k views · 1.3k likes · 171 reposts · 641 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 
