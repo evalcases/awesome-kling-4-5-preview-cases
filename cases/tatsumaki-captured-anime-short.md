@@ -9,7 +9,7 @@ An animated One Punch Man scene follows Tatsumaki through a sequence about her c
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 7.5k views · 112 likes · 8 reposts · 50 bookmarks · 1 replies (as of 2027-01-01) |
+| Original post | 100k views · 1.1k likes · 48 reposts · 496 bookmarks · 8 replies (as of 2027-01-01) |
 
 ## Output
 
