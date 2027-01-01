@@ -9,7 +9,7 @@ A Kling 4.5 Preview animation of dragon-like creatures flying through fog and mi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@lexx_aura](https://x.com/lexx_aura) |
-| Original post | 143k views · 3k likes · 321 reposts · 1.1k bookmarks · 93 replies (as of 2026-12-31) |
+| Original post | 145k views · 3k likes · 326 reposts · 1.2k bookmarks · 94 replies (as of 2027-01-01) |
 
 ## Output
 
