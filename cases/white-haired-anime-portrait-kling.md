@@ -9,7 +9,7 @@ An anime clip of a white-haired character in a yellow and red jacket, made with 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@aymducking](https://x.com/aymducking) |
-| Original post | 47k views · 304 likes · 17 reposts · 109 bookmarks · 35 replies (as of 2026-12-31) |
+| Original post | 47k views · 302 likes · 21 reposts · 133 bookmarks · 35 replies (as of 2027-01-01) |
 
 ## Output
 

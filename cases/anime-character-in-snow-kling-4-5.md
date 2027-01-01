@@ -9,7 +9,7 @@ An animated clip of an anime girl with long braids surrounded by small creatures
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-other](https://www.evalcases.com/categories/video-other) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 18k views · 850 likes · 97 reposts · 116 bookmarks · 28 replies (as of 2026-12-31) |
+| Original post | 18k views · 852 likes · 97 reposts · 115 bookmarks · 28 replies (as of 2027-01-01) |
 
 ## Output
 
