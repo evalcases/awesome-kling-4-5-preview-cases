@@ -9,7 +9,7 @@ A short hand-drawn animation in a living room, where a broken window and a red c
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@keshiAIart](https://x.com/keshiAIart) |
-| Original post | 16k views · 824 likes · 111 reposts · 144 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 24k views · 889 likes · 119 reposts · 158 bookmarks · 10 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An anime rooftop scene shows Jogo and Mahito facing a confrontation under a blue
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 36k views · 446 likes · 37 reposts · 195 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 38k views · 462 likes · 38 reposts · 199 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An Ultraman figure flies above the Earth, posted as a Kling 4.5 clip.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@niwowish](https://x.com/niwowish) |
-| Original post | 50k views · 469 likes · 48 reposts · 201 bookmarks · 15 replies (as of 2026-12-31) |
+| Original post | 50k views · 471 likes · 48 reposts · 202 bookmarks · 15 replies (as of 2027-01-01) |
 
 ## Output
 

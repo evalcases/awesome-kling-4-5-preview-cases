@@ -9,7 +9,7 @@ An illustrated horror short moves from a couple sleeping in bed to a frightening
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 1.7M views · 7.1k likes · 601 reposts · 3.2k bookmarks · 74 replies (as of 2026-12-31) |
+| Original post | 1.9M views · 7.8k likes · 647 reposts · 3.5k bookmarks · 74 replies (as of 2027-01-01) |
 
 ## Output
 

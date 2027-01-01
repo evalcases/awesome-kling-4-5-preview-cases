@@ -9,7 +9,7 @@ An illustrated fight sequence in which Shang-Chi uses glowing energy rings again
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Goyart_studio](https://x.com/Goyart_studio) |
-| Original post | 179k views · 2.9k likes · 303 reposts · 884 bookmarks · 28 replies (as of 2026-12-31) |
+| Original post | 205k views · 3.3k likes · 338 reposts · 1k bookmarks · 29 replies (as of 2027-01-01) |
 
 ## Output
 

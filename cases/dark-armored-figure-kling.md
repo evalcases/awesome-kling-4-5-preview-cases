@@ -9,7 +9,7 @@ A cinematic animation shows a dark, spiky armored creature lunging and striking 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Aiwithkami](https://x.com/Aiwithkami) |
-| Original post | 16k views · 131 likes · 8 reposts · 67 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 16k views · 131 likes · 8 reposts · 68 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Output
 

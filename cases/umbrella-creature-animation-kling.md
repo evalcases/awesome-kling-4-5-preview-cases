@@ -9,7 +9,7 @@ A hand-drawn animation shows a small blue figure holding a yellow umbrella benea
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@xIrissy](https://x.com/xIrissy) |
-| Original post | 867k views · 7.3k likes · 485 reposts · 1.8k bookmarks · 87 replies (as of 2026-12-31) |
+| Original post | 954k views · 8.1k likes · 516 reposts · 1.9k bookmarks · 87 replies (as of 2027-01-01) |
 
 ## Output
 
