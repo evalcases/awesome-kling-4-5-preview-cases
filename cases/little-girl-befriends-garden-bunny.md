@@ -9,7 +9,7 @@ A little girl finds a tiny bunny in a garden and watches her friendship with it 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@aiwithaayat](https://x.com/aiwithaayat) |
-| Original post | 4.4k views · 122 likes · 0 reposts · 0 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 5.5k views · 122 likes · 7 reposts · 2 bookmarks · 28 replies (as of 2027-01-01) |
 
 ## Output
 

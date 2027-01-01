@@ -9,7 +9,7 @@ An anime-style battle between Asta and Frieren features sword fighting and large
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@iiamjeph](https://x.com/iiamjeph) |
-| Original post | 7.1k views · 130 likes · 8 reposts · 9 bookmarks · 49 replies (as of 2026-12-31) |
+| Original post | 11k views · 146 likes · 7 reposts · 11 bookmarks · 64 replies (as of 2027-01-01) |
 
 ## Output
 
