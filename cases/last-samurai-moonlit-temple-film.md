@@ -9,7 +9,7 @@ An illustrated fantasy scene shows a white-haired samurai facing armored warrior
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@bigoma_x](https://x.com/bigoma_x) |
-| Original post | 34k views · 282 likes · 55 reposts · 20 bookmarks · 140 replies (as of 2026-12-31) |
+| Original post | 34k views · 253 likes · 44 reposts · 20 bookmarks · 141 replies (as of 2027-01-01) |
 
 ## Output
 

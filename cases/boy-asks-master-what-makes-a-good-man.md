@@ -9,7 +9,7 @@ A stylized animated short follows a young boy asking his master what it takes to
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@phaze_XX](https://x.com/phaze_XX) |
-| Original post | 10k views · 278 likes · 78 reposts · 25 bookmarks · 93 replies (as of 2026-12-31) |
+| Original post | 10k views · 278 likes · 78 reposts · 25 bookmarks · 93 replies (as of 2027-01-01) |
 
 ## Output
 

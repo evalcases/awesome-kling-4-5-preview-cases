@@ -9,7 +9,7 @@ An anime-style animated short in which a muscular character screams, followed by
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@Poulk_wgman](https://x.com/Poulk_wgman) |
-| Original post | 3.5M views · 9k likes · 484 reposts · 2.6k bookmarks · 175 replies (as of 2026-12-31) |
+| Original post | 3.5M views · 9.1k likes · 485 reposts · 2.6k bookmarks · 175 replies (as of 2027-01-01) |
 
 ## Output
 
