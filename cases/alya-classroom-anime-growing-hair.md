@@ -9,7 +9,7 @@ An anime scene featuring Alya and classmates in a classroom ends with Alya's hai
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Buzzcut_seiyuu](https://x.com/Buzzcut_seiyuu) |
-| Original post | 107k views · 1.7k likes · 69 reposts · 946 bookmarks · 7 replies (as of 2027-01-01) |
+| Original post | 110k views · 1.8k likes · 70 reposts · 955 bookmarks · 7 replies (as of 2027-01-01) |
 
 ## Output
 

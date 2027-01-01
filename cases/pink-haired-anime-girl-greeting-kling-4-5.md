@@ -9,7 +9,7 @@ A short anime video of a pink-haired girl with blue eyes, smiling and looking up
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@takowa3bi](https://x.com/takowa3bi) |
-| Original post | 10k views · 598 likes · 34 reposts · 146 bookmarks · 6 replies (as of 2027-01-01) |
+| Original post | 11k views · 599 likes · 34 reposts · 145 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

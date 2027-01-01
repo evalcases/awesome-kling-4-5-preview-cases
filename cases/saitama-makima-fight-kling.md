@@ -9,7 +9,7 @@ An anime fight clip placing Saitama in the world of Chainsaw Man, billed as Maki
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@YaseenK7212](https://x.com/YaseenK7212) |
-| Original post | 99k views · 1.2k likes · 118 reposts · 530 bookmarks · 3 replies (as of 2027-01-01) |
+| Original post | 121k views · 1.4k likes · 140 reposts · 607 bookmarks · 3 replies (as of 2027-01-01) |
 
 ## Output
 

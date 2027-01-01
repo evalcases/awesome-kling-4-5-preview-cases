@@ -9,7 +9,7 @@ An animated battle piece titled Omni-Man vs Battle Beast, with Battle Beast hold
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Artedeingenio](https://x.com/Artedeingenio) |
-| Original post | 7.2k views · 226 likes · 39 reposts · 76 bookmarks · 5 replies (as of 2027-01-01) |
+| Original post | 7.2k views · 225 likes · 39 reposts · 76 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

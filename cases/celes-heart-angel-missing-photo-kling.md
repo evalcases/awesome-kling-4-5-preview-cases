@@ -9,7 +9,7 @@ An anime side-story short, Celes Heart extra episode "The angel isn't in the pho
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@RatteSub](https://x.com/RatteSub) |
-| Original post | 38k views · 512 likes · 23 reposts · 9 bookmarks · 23 replies (as of 2027-01-01) |
+| Original post | 38k views · 511 likes · 23 reposts · 8 bookmarks · 23 replies (as of 2027-01-01) |
 
 ## Output
 
