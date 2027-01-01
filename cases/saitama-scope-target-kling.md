@@ -9,7 +9,7 @@ An anime clip shows Saitama centered in a sniper scope with a green onion beside
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Cicily_aura](https://x.com/Cicily_aura) |
-| Original post | 10M views · 82k likes · 3.5k reposts · 19k bookmarks · 215 replies (as of 2026-12-31) |
+| Original post | 11M views · 84k likes · 3.6k reposts · 19k bookmarks · 219 replies (as of 2027-01-01) |
 
 ## Output
 

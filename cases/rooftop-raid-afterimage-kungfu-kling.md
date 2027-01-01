@@ -9,7 +9,7 @@ Kling 4.5 generated an afterimage kung-fu rooftop raid.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@yachimat_manga](https://x.com/yachimat_manga) |
-| Original post | 16k views · 242 likes · 19 reposts · 93 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 16k views · 244 likes · 19 reposts · 93 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 
