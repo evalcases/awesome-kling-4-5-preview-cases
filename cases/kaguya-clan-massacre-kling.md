@@ -9,7 +9,7 @@ A moonlit anime village sits in mist, introducing a fan animation of the Kaguya 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@dolceaidev](https://x.com/dolceaidev) |
-| Original post | 7.8k views · 279 likes · 39 reposts · 120 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 8.1k views · 290 likes · 42 reposts · 121 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

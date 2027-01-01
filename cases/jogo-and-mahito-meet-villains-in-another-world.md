@@ -9,7 +9,7 @@ Jogo and Mahito arrive in another world tired of losing and encounter two villai
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 125k views · 3.1k likes · 256 reposts · 1.2k bookmarks · 26 replies (as of 2026-12-31) |
+| Original post | 137k views · 3.3k likes · 273 reposts · 1.3k bookmarks · 26 replies (as of 2027-01-01) |
 
 ## Output
 
