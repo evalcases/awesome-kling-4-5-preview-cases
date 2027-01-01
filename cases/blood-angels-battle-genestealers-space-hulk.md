@@ -9,7 +9,7 @@ A three-minute Warhammer 40K horror episode in which Blood Angels Terminators fi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@BibonV](https://x.com/BibonV) |
-| Original post | 59k views · 1.9k likes · 164 reposts · 598 bookmarks · 31 replies (as of 2026-12-31) |
+| Original post | 81k views · 2.2k likes · 192 reposts · 699 bookmarks · 36 replies (as of 2027-01-01) |
 
 ## Output
 

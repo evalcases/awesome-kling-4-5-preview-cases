@@ -9,7 +9,7 @@ Monks with a baby carriage walk through a coastal town before the scene cuts to 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@xmliisu](https://x.com/xmliisu) |
-| Original post | 90k views · 683 likes · 28 reposts · 143 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 91k views · 682 likes · 28 reposts · 141 bookmarks · 10 replies (as of 2027-01-01) |
 
 ## Output
 

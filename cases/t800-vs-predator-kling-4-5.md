@@ -9,7 +9,7 @@ A face-off between the T-800 and the Predator inside a living room, made with Kl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 20k views · 272 likes · 48 reposts · 95 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 20k views · 279 likes · 49 reposts · 97 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

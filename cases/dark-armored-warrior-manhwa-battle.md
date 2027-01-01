@@ -9,7 +9,7 @@ A stylized manhwa fight scene featuring a dark armored warrior and lightning eff
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@GMIDave](https://x.com/GMIDave) |
-| Original post | 16k views · 192 likes · 16 reposts · 49 bookmarks · 72 replies (as of 2026-12-31) |
+| Original post | 17k views · 171 likes · 11 reposts · 48 bookmarks · 73 replies (as of 2027-01-01) |
 
 ## Output
 

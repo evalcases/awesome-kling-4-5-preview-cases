@@ -9,7 +9,7 @@ An anime-style battle between Hulk and Superman.
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 92k views · 1.8k likes · 216 reposts · 605 bookmarks · 50 replies (as of 2026-12-31) |
+| Original post | 105k views · 2.1k likes · 252 reposts · 743 bookmarks · 58 replies (as of 2027-01-01) |
 
 ## Output
 

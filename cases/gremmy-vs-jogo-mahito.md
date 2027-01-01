@@ -9,7 +9,7 @@ A fan-made anime fight made with Kling 4.5, titled Gremmy vs Jogo and Mahito, op
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Uraharastudio](https://x.com/Uraharastudio) |
-| Original post | 93k views · 1.2k likes · 96 reposts · 453 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 104k views · 1.4k likes · 101 reposts · 487 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Output
 
