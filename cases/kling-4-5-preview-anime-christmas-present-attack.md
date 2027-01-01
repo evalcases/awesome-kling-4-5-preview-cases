@@ -9,7 +9,7 @@ A 20-second playful anime POV Christmas character short generated with Kling 4.5
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@takowa3bi](https://x.com/takowa3bi) |
-| Original post | 3.7k views · 187 likes · 15 reposts · 37 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 3.7k views · 190 likes · 16 reposts · 38 bookmarks · 5 replies (as of 2027-01-01) |
 
 ## Output
 

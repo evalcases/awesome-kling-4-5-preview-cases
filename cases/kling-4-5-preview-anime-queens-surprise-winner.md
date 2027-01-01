@@ -9,7 +9,7 @@ An anime battle clip made with Kling 4.5, in which anime queens enter a fight an
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ardenovalabs](https://x.com/ardenovalabs) |
-| Original post | 31k views · 714 likes · 99 reposts · 390 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 31k views · 724 likes · 101 reposts · 395 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

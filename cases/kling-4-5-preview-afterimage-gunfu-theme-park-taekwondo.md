@@ -9,7 +9,7 @@ An anime action clip made with Kling 4.5, showing an afterimage gun-fu fight and
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@yachimat_manga](https://x.com/yachimat_manga) |
-| Original post | 5.6k views · 113 likes · 16 reposts · 48 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 5.6k views · 113 likes · 16 reposts · 48 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 

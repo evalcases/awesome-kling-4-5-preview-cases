@@ -9,7 +9,7 @@ An anime transformation clip made with Kling 4.5, showing a character awakening 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 3.1k views · 181 likes · 33 reposts · 139 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 3.1k views · 182 likes · 33 reposts · 139 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 

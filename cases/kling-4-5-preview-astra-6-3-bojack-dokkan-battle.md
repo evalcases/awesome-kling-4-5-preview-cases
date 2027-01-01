@@ -9,7 +9,7 @@ A 49-second Dragon Ball Dokkan Battle Bojack anime action video produced with Kl
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@LEMANDATAIRE__](https://x.com/LEMANDATAIRE__) |
-| Original post | 9.6k views · 257 likes · 19 reposts · 12 bookmarks · 9 replies (as of 2026-12-31) |
+| Original post | 9.6k views · 256 likes · 19 reposts · 12 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Output
 

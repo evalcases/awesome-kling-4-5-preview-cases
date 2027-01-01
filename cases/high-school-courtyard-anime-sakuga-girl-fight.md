@@ -9,7 +9,7 @@ A 30-second hand-drawn 2D anime sakuga fight sequence between two rival high-sch
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@ZaraIrahh](https://x.com/ZaraIrahh) |
-| Original post | 13k views · 248 likes · 42 reposts · 82 bookmarks · 26 replies (as of 2026-12-31) |
+| Original post | 25k views · 247 likes · 41 reposts · 83 bookmarks · 26 replies (as of 2027-01-01) |
 
 ## Prompt
 

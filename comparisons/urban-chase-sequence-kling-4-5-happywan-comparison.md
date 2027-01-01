@@ -9,7 +9,7 @@ A stacked comparison of a fast-paced urban chase sequence, with Kling 4.5 on top
 | Models | [Kling 4.5 Preview](../README.md) vs [HappyWan](https://github.com/evalcases/awesome-happywan-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@Weeleey6](https://x.com/Weeleey6) |
-| Original post | 52k views · 229 likes · 188 reposts · 130 bookmarks · 245 replies (as of 2026-12-31) |
+| Original post | 52k views · 230 likes · 189 reposts · 129 bookmarks · 245 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 
