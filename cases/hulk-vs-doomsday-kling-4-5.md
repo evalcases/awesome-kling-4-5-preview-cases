@@ -9,7 +9,7 @@ A fight scene of Hulk facing Doomsday on a burning city street, made with Kling 
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-action](https://www.evalcases.com/categories/video-action) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 64k views · 1.3k likes · 155 reposts · 447 bookmarks · 21 replies (as of 2027-01-01) |
+| Original post | 64k views · 1.3k likes · 155 reposts · 448 bookmarks · 21 replies (as of 2027-01-01) |
 
 ## Output
 
