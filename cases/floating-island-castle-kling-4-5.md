@@ -9,7 +9,7 @@ A fantasy castle complex built across floating islands above the clouds, made wi
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@JuanCarlos69388](https://x.com/JuanCarlos69388) |
-| Original post | 29k views · 687 likes · 93 reposts · 268 bookmarks · 17 replies (as of 2027-01-01) |
+| Original post | 29k views · 687 likes · 93 reposts · 268 bookmarks · 17 replies (as of 2027-01-02) |
 
 ## Output
 

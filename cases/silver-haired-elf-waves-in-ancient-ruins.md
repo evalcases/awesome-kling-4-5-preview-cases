@@ -9,7 +9,7 @@ An anime-style silver-haired elf gestures in sunlit stone ruins; the author list
 | Model | [Kling 4.5 Preview](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@nbykos](https://x.com/nbykos) |
-| Original post | 72k views · 2k likes · 121 reposts · 786 bookmarks · 14 replies (as of 2027-01-01) |
+| Original post | 74k views · 2k likes · 124 reposts · 792 bookmarks · 14 replies (as of 2027-01-02) |
 
 ## Output
 
